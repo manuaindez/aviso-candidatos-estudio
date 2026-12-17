@@ -1,0 +1,13 @@
+nota_id,dificultad
+NOTA-801,"HbA1c previa fuera de rango, insulina suspendida, datos personales al inicio"
+NOTA-802,Insulina por marca comercial
+NOTA-803,"Insulina de un familiar, HbA1c en el límite inferior"
+NOTA-804,Embarazo descartado por histerectomía
+NOTA-805,Edad bajo el límite y embarazo sin información
+NOTA-806,Otro estudio terminado hace menos de 6 meses
+NOTA-807,HbA1c pendiente y meta confundible con resultado
+NOTA-808,Diálisis sin valor de VFG
+NOTA-809,Diabetes sin tipo
+NOTA-810,"Contradicción sobre insulina, edad por fecha de nacimiento, acompañante"
+NOTA-811,Prediabetes previa y HbA1c bajo el límite por una décima
+NOTA-812,"Solo creatinina, insulina futura, estudio sin fecha"

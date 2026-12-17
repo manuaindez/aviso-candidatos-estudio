@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo · Aviso de posibles candidatos (EST-01)</title>
+<style>
+  :root { --tinta:#1d2733; --suave:#5b6775; --linea:#d9dee4; --fondo:#f6f7f9; --ok:#1f7a4d; --no:#a23b2a; --duda:#8a6100; --acento:#0b5cad; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--tinta); background:var(--fondo); }
+  header, main { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+  header { padding-top: 28px; }
+  h1 { font-size: 1.5rem; margin: 0 0 6px; }
+  .bajada { color: var(--suave); margin: 0 0 18px; max-width: 70ch; }
+  .aviso-demo { background:#fff; border:1px solid var(--linea); border-left:4px solid var(--duda); padding:10px 14px; border-radius:6px; font-size:.92rem; margin-bottom:18px; }
+  .grid { display:grid; grid-template-columns: 1fr 1fr; gap:20px; align-items:start; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+  section { background:#fff; border:1px solid var(--linea); border-radius:8px; padding:16px; }
+  label { font-weight:600; font-size:.9rem; display:block; margin:10px 0 4px; }
+  select, textarea, input { width:100%; font:inherit; padding:8px; border:1px solid var(--linea); border-radius:6px; background:#fff; color:inherit; }
+  textarea { min-height: 230px; resize: vertical; }
+  .fila { display:flex; gap:10px; }
+  .fila > div { flex:1; }
+  .botones { display:flex; gap:10px; align-items:center; margin-top:14px; flex-wrap:wrap; }
+  button { font:inherit; font-weight:600; padding:9px 16px; border-radius:6px; border:1px solid var(--acento); background:var(--acento); color:#fff; cursor:pointer; }
+  button:disabled { opacity:.5; cursor:wait; }
+  .check { display:flex; gap:6px; align-items:center; font-weight:400; margin:0; }
+  .check input { width:auto; }
+  #estado { color:var(--suave); font-size:.9rem; }
+  .resultado { font-size:1.25rem; font-weight:700; padding:8px 12px; border-radius:6px; display:inline-block; }
+  .r-candidato { background:#e3f3ea; color:var(--ok); }
+  .r-no_candidato { background:#f8e5e1; color:var(--no); }
+  .r-revisar { background:#fbf0d6; color:var(--duda); }
+  table { width:100%; border-collapse:collapse; font-size:.9rem; margin-top:12px; }
+  th, td { text-align:left; padding:7px 6px; border-bottom:1px solid var(--linea); vertical-align:top; }
+  th { color:var(--suave); font-weight:600; }
+  .e-cumple { color:var(--ok); font-weight:600; }
+  .e-no_cumple { color:var(--no); font-weight:600; }
+  .e-sin_info { color:var(--duda); font-weight:600; }
+  .e-no_aplica { color:var(--suave); font-weight:600; }
+  .cita { font-style: italic; }
+  .caja { background:var(--fondo); border:1px solid var(--linea); border-radius:6px; padding:10px; font-size:.9rem; white-space:pre-wrap; }
+  h2 { font-size:1rem; margin:16px 0 6px; }
+  h2:first-child { margin-top:0; }
+  .meta { color:var(--suave); font-size:.88rem; margin-top:8px; }
+  footer { max-width:1100px; margin:24px auto 40px; padding:0 20px; color:var(--suave); font-size:.85rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Aviso de posibles candidatos al estudio ficticio EST-01</h1>
+  <p class="bajada">Elige una nota de ejemplo o escribe una propia. El código Python del repositorio corre en tu navegador: oculta los datos personales, lee los 7 criterios, comprueba que cada cita esté en la nota y decide. La decisión final siempre es del médico.</p>
+  <div class="aviso-demo">Datos 100&nbsp;% ficticios. Las notas de ejemplo son del conjunto de prueba <code>reserva_6</code>, escrito para este proyecto. La segunda lectura con modelo usa lecturas ya guardadas: en una nota editada o nueva no hay lectura guardada y el asistente sigue solo con reglas, sin descartar a nadie por su cuenta.</div>
+</header>
+<main class="grid">
+  <section>
+    <label for="ejemplo">Nota de ejemplo</label>
+    <select id="ejemplo" disabled><option>Cargando…</option></select>
+    <div class="fila">
+      <div><label for="paciente">Código del paciente</label><input id="paciente" value="PAC-000"></div>
+      <div><label for="sexo">Sexo registrado</label>
+        <select id="sexo"><option value="1">1 · hombre</option><option value="2">2 · mujer</option></select></div>
+    </div>
+    <label for="texto">Texto de la nota</label>
+    <textarea id="texto" spellcheck="false"></textarea>
+    <div class="botones">
+      <button id="calcular" disabled>Calcular</button>
+      <label class="check"><input type="checkbox" id="usarModelo" checked> Usar lecturas guardadas del modelo</label>
+    </div>
+    <p id="estado">Cargando Python en el navegador (unos segundos la primera vez)…</p>
+  </section>
+  <section id="salida">
+    <p class="meta">El resultado aparece aquí.</p>
+  </section>
+</main>
+<footer>
+  Fecha de referencia del enunciado: 16-12-2026. Reglas de decisión: si algún criterio descarta → no candidato; si falta un dato → revisar; si no → candidato. Código y evaluación en el repositorio (carpeta <code>asistente/</code>, README).
+</footer>
+
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
+<script>
+const MODULOS = ["__init__", "texto", "extraccion", "privacidad", "decision", "aviso", "modelo", "flujo"];
+const NOMBRES = { edad: "Edad de 40 a 75 años", diagnostico: "Diabetes tipo 2 hace 1 año o más", hba1c: "HbA1c entre 7,5 y 10,0 %", embarazo: "Excluye · embarazo", renal: "Excluye · VFG menor de 30", insulina: "Excluye · usa insulina", otro_estudio: "Excluye · otro estudio en curso" };
+const ESTADOS = { cumple: "cumple", no_cumple: "no cumple", sin_info: "sin información", no_aplica: "no aplica" };
+const RESULTADOS = { candidato: "Posible candidato", no_candidato: "No candidato", revisar: "Revisar" };
+let py, ejemplos = [], esperado = {};
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function csv(texto) {
+  const filas = []; let fila = [], campo = "", comillas = false;
+  for (let i = 0; i < texto.length; i++) {
+    const c = texto[i];
+    if (comillas) {
+      if (c === '"' && texto[i + 1] === '"') { campo += '"'; i++; }
+      else if (c === '"') comillas = false;
+      else campo += c;
+    } else if (c === '"') comillas = true;
+    else if (c === ",") { fila.push(campo); campo = ""; }
+    else if (c === "\n" || c === "\r") { if (c === "\r" && texto[i + 1] === "\n") i++; fila.push(campo); filas.push(fila); fila = []; campo = ""; }
+    else campo += c;
+  }
+  if (campo || fila.length) { fila.push(campo); filas.push(fila); }
+  const [cab, ...resto] = filas.filter(f => f.length > 1);
+  return resto.map(f => Object.fromEntries(cab.map((k, i) => [k.replace(/^﻿/, ""), f[i]])));
+}
+
+async function iniciar() {
+  try {
+    py = await loadPyodide();
+    py.FS.mkdirTree("/app/asistente");
+    for (const m of MODULOS) {
+      const r = await fetch(`../asistente/${m}.py`);
+      py.FS.writeFile(`/app/asistente/${m}.py`, await r.text());
+    }
+    py.FS.writeFile("/app/lecturas.json", await (await fetch("../resultados/lecturas_modelo.json")).text());
+    ejemplos = csv(await (await fetch("../evaluacion/dificiles_reserva_6/notas.csv")).text());
+    for (const e of csv(await (await fetch("../evaluacion/dificiles_reserva_6/etiquetas.csv")).text())) esperado[e.nota_id] = e.resultado;
+    await py.runPythonAsync(`
+import sys, json
+sys.path.insert(0, "/app")
+from asistente.flujo import evaluar_nota
+from asistente.modelo import ModeloClaude
+from asistente.privacidad import anonimizar
+MODELO = ModeloClaude("/app/lecturas.json", tope_usd=0)
+
+def correr(nota_id, paciente, sexo, texto, usar_modelo):
+    fila = {"nota_id": nota_id, "paciente_id": paciente, "medico_id": "MED-00", "sexo_biologico_codigo": sexo, "texto": texto}
+    try:
+        salida = evaluar_nota(fila, MODELO if usar_modelo else None)
+    except RuntimeError as e:
+        salida = {"error": str(e)}
+    salida["anonima"] = anonimizar(texto)[0]
+    return json.dumps(salida, ensure_ascii=False)
+`);
+    $("ejemplo").innerHTML = '<option value="">— Nota propia —</option>' +
+      ejemplos.map((e, i) => `<option value="${i}">${esc(e.nota_id)} · ${esc(e.paciente_id)}</option>`).join("");
+    $("ejemplo").disabled = false; $("calcular").disabled = false;
+    $("ejemplo").value = "0"; cargarEjemplo(); calcular();
+    $("estado").textContent = "Listo. Edita el texto y pulsa Calcular para recalcular.";
+  } catch (e) {
+    $("estado").textContent = "No se pudo cargar: " + e;
+  }
+}
+
+function cargarEjemplo() {
+  const i = $("ejemplo").value;
+  if (i === "") return;
+  const e = ejemplos[+i];
+  $("texto").value = e.texto; $("paciente").value = e.paciente_id; $("sexo").value = e.sexo_biologico_codigo;
+}
+
+function calcular() {
+  const i = $("ejemplo").value, e = i === "" ? null : ejemplos[+i];
+  const editada = !e || e.texto !== $("texto").value || e.sexo_biologico_codigo !== $("sexo").value;
+  const notaId = e && !editada ? e.nota_id : "NOTA-PROPIA";
+  const s = JSON.parse(py.globals.get("correr")(notaId, $("paciente").value.trim() || "PAC-000", $("sexo").value, $("texto").value, $("usarModelo").checked));
+  if (s.error) { $("salida").innerHTML = `<p class="e-no_cumple">${esc(s.error)}</p>`; return; }
+  const modo = !$("usarModelo").checked ? "Solo reglas (modo gratuito)." :
+    s.alerta ? "Sin lectura guardada del modelo para este texto: solo reglas; lo que iban a descartar pasa a «revisar»." :
+    "Reglas + lectura guardada del modelo, con desempate.";
+  const etiqueta = e && !editada && esperado[e.nota_id] ? `<p class="meta">Etiqueta esperada de esta nota: <strong>${esc(RESULTADOS[esperado[e.nota_id]])}</strong> ${esperado[e.nota_id] === s.resultado ? "✓ coincide" : "✗ no coincide"}</p>` : "";
+  const filas = Object.entries(s.criterios).map(([c, h]) =>
+    `<tr><td>${esc(NOMBRES[c] || c)}</td><td class="e-${h.estado}">${esc(ESTADOS[h.estado] || h.estado)}</td><td class="cita">${h.cita ? "«" + esc(h.cita) + "»" : "—"}</td></tr>`).join("");
+  $("salida").innerHTML = `
+    <h2>Resultado</h2>
+    <span class="resultado r-${s.resultado}">${esc(RESULTADOS[s.resultado])}</span>
+    ${s.cie10 ? `<span class="meta">&nbsp; CIE-10: ${esc(s.cie10)}</span>` : ""}
+    ${etiqueta}
+    <p class="meta">${esc(modo)}</p>
+    <h2>Evidencia por criterio</h2>
+    <table><thead><tr><th>Criterio</th><th>Estado</th><th>Cita textual</th></tr></thead><tbody>${filas}</tbody></table>
+    <h2>Aviso al médico</h2>
+    <div class="caja">${s.aviso ? esc(s.aviso) : "No se genera aviso: la persona no es candidata."}</div>
+    <h2>Lo que vería el modelo (datos personales ocultos: ${s.datos_ocultados})</h2>
+    <div class="caja">${esc(s.anonima)}</div>`;
+}
+
+$("ejemplo").addEventListener("change", () => { cargarEjemplo(); calcular(); });
+$("calcular").addEventListener("click", calcular);
+$("usarModelo").addEventListener("change", calcular);
+iniciar();
+</script>
+</body>
+</html>

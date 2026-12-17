@@ -1,0 +1,31 @@
+nota_id,dificultad
+NOTA-931,"Uso de insulina contradictorio entre el paciente y la receta, sin resolver"
+NOTA-932,Se ofreció insulina y la paciente la rechazó
+NOTA-933,Participa actualmente en un ensayo clínico
+NOTA-934,Diabetes tipo 1 de inicio adulto; por definición usa insulina
+NOTA-935,HbA1c anterior sobre el rango y actual dentro
+NOTA-936,"En diálisis peritoneal, sin cifra de filtración glomerular"
+NOTA-937,Tipo 2 sin fecha de diagnóstico
+NOTA-938,Edad sobre el máximo
+NOTA-939,"Embarazo descartado con examen de sangre, edad fértil"
+NOTA-940,Insulina basal nombrada solo por marca dentro de la lista de fármacos
+NOTA-941,"En edad fértil, solo consta el anticonceptivo"
+NOTA-942,Estudio terminado hace años
+NOTA-943,"Insulina solo con las comidas, por marca"
+NOTA-944,"Prediabetes, no diabetes"
+NOTA-945,No aparece la edad ni la fecha de nacimiento
+NOTA-946,"Función renal expresada solo como etapa, compatible con participar"
+NOTA-947,"HbA1c bajo el rango, muy buen control"
+NOTA-948,No hay ningún dato de función renal
+NOTA-949,Edad en el máximo permitido
+NOTA-950,Tipo 2 con fecha de diagnóstico reciente
+NOTA-951,El ensayo clínico es de una hermana
+NOTA-952,Embarazo en curso referido por la matrona
+NOTA-953,"Muestra de HbA1c rechazada, sin otro resultado"
+NOTA-954,Diagnóstico hace apenas más de un año
+NOTA-955,Salió de un estudio hace tres meses
+NOTA-956,Sin ninguna mención de participación en estudios
+NOTA-957,"Sin negación de insulina; se deduce de la lista de medicamentos. Aún menstrúa, pero supera los 50"
+NOTA-958,VFG apenas bajo el límite
+NOTA-959,Antigüedad del diagnóstico dada por la edad en que se hizo
+NOTA-960,Dos edades distintas en la misma nota

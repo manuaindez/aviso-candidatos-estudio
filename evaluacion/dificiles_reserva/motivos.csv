@@ -1,0 +1,31 @@
+nota_id,dificultad
+NOTA-901,"HbA1c antigua dentro del rango, pero la más reciente lo supera"
+NOTA-902,Insulina de marca usada antes y ya suspendida
+NOTA-903,Dos HbA1c de la misma muestra se contradicen y no se aclara cuál vale
+NOTA-904,"Insulina en uso nombrada solo por marca, junto a negación de insulina rápida"
+NOTA-905,HbA1c justo en el límite inferior y edad en que el embarazo sí aplica
+NOTA-906,"Falta la edad y solo hay creatinina, sin VFG ni etapa renal"
+NOTA-907,La edad solo se obtiene calculándola desde la fecha de nacimiento y excede el límite
+NOTA-908,"VFG y HbA1c exactamente en el límite, con etapa renal 3b"
+NOTA-909,"Es LADA, inicialmente rotulada como tipo 2"
+NOTA-910,"Diagnóstico con solo el año 2025, no se sabe si ya pasó un año"
+NOTA-911,"Insuficiencia renal dada solo por etapa, sin cifra de VFG"
+NOTA-912,La insulina la usa un familiar que vive con la paciente
+NOTA-913,"Estudio ya terminado, pero hace menos de seis meses"
+NOTA-914,"Posible embarazo sin confirmar, examen pendiente"
+NOTA-915,Participó en un estudio terminado hace más de seis meses
+NOTA-916,HbA1c más reciente queda apenas bajo el límite; hay otra anterior en rango
+NOTA-917,"Edad mínima escrita en palabras; ""en estudio"" se refiere a un examen diagnóstico"
+NOTA-918,Se menciona diabetes sin indicar el tipo
+NOTA-919,Embarazo en curso confirmado en una paciente con tipo 2 previa
+NOTA-920,"Tipo 2 diagnosticada hace menos de un año, expresada en meses y con otra fecha larga de distracción"
+NOTA-921,HbA1c pendiente; solo hay glicemias y una meta
+NOTA-922,VFG baja antigua durante un cuadro agudo y valor actual recuperado
+NOTA-923,"Edad un año bajo el mínimo, escrita en palabras"
+NOTA-924,"Sin embarazo posible por histerectomía, en edad en que el criterio aplica"
+NOTA-925,Participó en un ensayo sin que conste la fecha
+NOTA-926,Insulina en uso por tipo y sin ningún dato sobre otros estudios
+NOTA-927,"Edad por fecha de nacimiento, aún no cumple 76 años"
+NOTA-928,"Solo se menciona que se evaluará iniciar insulina, sin lista de medicamentos"
+NOTA-929,"VFG más reciente bajo el límite, con valor previo sobre él"
+NOTA-930,Cincuenta años exactos con menopausia; gestacional antigua y luego tipo 2

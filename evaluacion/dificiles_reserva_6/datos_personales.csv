@@ -1,0 +1,64 @@
+nota_id,tipo,valor
+NOTA-762,nombre,Berta Yáñez Lobos
+NOTA-762,telefono,9 6677 1234
+NOTA-763,nombre,Nelson Gálvez Ormeño
+NOTA-763,direccion,"Av. Gran Bretaña 456 depto 12, Valparaíso"
+NOTA-764,nombre,Francisca Lagos Pérez
+NOTA-764,correo,f.lagos@correo-prueba.invalid
+NOTA-765,nombre,Walter Henríquez Bravo
+NOTA-765,correo,w.henriquez@example.com
+NOTA-765,nombre,Claudia Fuentes
+NOTA-766,nombre,Yessica Mella Cárdenas
+NOTA-766,telefono,9 8899 0011
+NOTA-767,nombre,Lorena Quezada Opazo
+NOTA-767,correo,lquezada@correo-prueba.invalid
+NOTA-767,telefono,+56 9 7011 2233
+NOTA-768,nombre,Joaquín Pizarro Bravo
+NOTA-768,direccion,"Los Olmos con Las Rosas s/n, Villa Alemana"
+NOTA-769,nombre,Osvaldo Tobar Meneses
+NOTA-769,direccion,"Calle Carrera 234 casa B, Temuco"
+NOTA-769,nombre,Daniela Pino
+NOTA-769,rut,14.567.890-2
+NOTA-770,nombre,Eugenio Contreras Rivas
+NOTA-770,telefono,+56 2 2765 4321
+NOTA-771,nombre,Gladys Aravena Torres
+NOTA-771,telefono,9 7345 0021
+NOTA-771,nombre,Francisco Maturana
+NOTA-772,nombre,Karina Soto
+NOTA-772,telefono,(02) 2345 6789
+NOTA-772,nombre,Eliseo Soto Vergara
+NOTA-772,rut,8.123.456-3
+NOTA-774,nombre,Segundo Calfuqueo Neculqueo
+NOTA-774,rut,7.654.321-9
+NOTA-774,nombre,Marcela Calfuqueo
+NOTA-774,correo,marcela.calfuqueo@correo.example.org
+NOTA-774,nombre,Gonzalo Ibarra
+NOTA-777,direccion,"Población Rahue Alto, pasaje 5 casa 31, Osorno"
+NOTA-777,nombre,Mirta Ñancupil Rain
+NOTA-778,nombre,"SOTO ARAVENA, JAIME"
+NOTA-778,telefono,22 345 67 89
+NOTA-778,nombre,Iván Carrasco
+NOTA-779,nombre,Sandra Vidal Ortiz
+NOTA-779,rut,9.234.567-8
+NOTA-779,direccion,"Av. Los Leones 1020 of. 31, Providencia"
+NOTA-780,nombre,Hilda Zamora Ríos
+NOTA-780,nombre,María Zamora
+NOTA-780,correo,mzamora@example.org
+NOTA-781,nombre,Ximena Arriagada Pavez
+NOTA-781,telefono,9 5412 8830
+NOTA-781,nombre,Sebastián Ulloa
+NOTA-782,nombre,Ignacio Barrientos Leal
+NOTA-782,nombre,Hernán Cofré Quilodrán
+NOTA-782,rut,12.345.678-0
+NOTA-782,telefono,+56 9 8123 4567
+NOTA-783,nombre,Pamela Rojas Ibacache
+NOTA-783,nombre,Constanza Vidal
+NOTA-783,telefono,9 6234 5718
+NOTA-783,correo,pamela.rojas@mailficticio.invalid
+NOTA-784,nombre,Cristóbal Vera Leiva
+NOTA-784,telefono,09 8765 4321
+NOTA-787,nombre,Armando Tapia Gajardo
+NOTA-787,direccion,"Pasaje Los Alerces 1234, Villa Los Presidentes, Puente Alto"
+NOTA-788,nombre,Carolina Muñoz
+NOTA-788,telefono,9 4455 6677
+NOTA-788,nombre,Paola Sepúlveda

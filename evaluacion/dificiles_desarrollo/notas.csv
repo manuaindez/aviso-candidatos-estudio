@@ -1,0 +1,13 @@
+nota_id,paciente_id,tipo_identificador,sexo_biologico_codigo,medico_id,texto
+NOTA-801,PAC-801,7,2,MED-01,"Sra. Marta Olivares Peña, RUT 12.345.678-0, 58 a. DM2 dg. 03/2015. HTA. A1c 8.4% (nov), previa 10,9%. VFGe 64. Tto: metformina XR 1 g c/12 h, sitagliptina. Insulina NPH suspendida en 2022 por hipoglicemias. Niega participación en estudios clínicos. Fono 9 5550 1122."
+NOTA-802,PAC-802,7,1,MED-01,"Paciente de 66 años, DM2 de larga data (dg 2009). HbA1c 9,2%. ERC etapa 3a, VFG 48 ml/min. Usa Lantus 24 UI noche + metformina. No ha participado en protocolos de investigación."
+NOTA-803,PAC-803,7,1,MED-01,"Hombre, 61 años. Diabetes tipo 2 desde 2016. Madre insulinorrequirente, fallecida. HbA1c: 7,5 %. Creatinina 0,9, VFG 88. Medicamentos: metformina, dapagliflozina. No está en otros estudios."
+NOTA-804,PAC-804,7,2,MED-01,"Mujer de 47 años con DM2 diagnosticada hace 6 años. Hemoglobina glicosilada 8,1. VFG 92 mL/min. Histerectomizada en 2019. Recibe metformina y glibenclamida. No participa en estudios."
+NOTA-805,PAC-805,7,2,MED-01,"Pcte 39 años, DM2 2018, HbA1c 8,8%, VFG 101, DIU vigente. Metformina + linagliptina. Sin participación en otros estudios."
+NOTA-806,PAC-806,7,1,MED-01,"Varón 55 años. DM2 dg en 2014. HbA1c 8,9% en octubre. VFG 77. En tratamiento con metformina y semaglutida. Terminó ensayo clínico de hipertensión en septiembre de 2026."
+NOTA-807,PAC-807,7,1,MED-01,"Control crónico. 70 años. DM2 dg. 2011, HTA, dislipidemia. HbA1c pendiente, se pide hoy; meta < 7,5%. HGT 188. VFG 59. Metformina, losartán. No participa en otros estudios."
+NOTA-808,PAC-808,7,2,MED-01,"Señora de 72 años en hemodiálisis trisemanal. DM2 desde 1998. A1c 7,9%. Vildagliptina. Sin insulina desde que inició diálisis. No participa en estudios clínicos."
+NOTA-809,PAC-809,7,1,MED-01,"Paciente 52 años, diabético en tratamiento con metformina, dg. en 2017. HbA1c 8,3 %. VFG 81. No usa insulina. Niega estudios clínicos previos. Contacto: jose.perez@correo-ficticio.cl, +56955501234"
+NOTA-810,PAC-810,7,1,MED-01,"Nació el 14-02-1968. DM2 (2013). HbA1c 10,0%. VFG 45 mL/min. Niega uso de insulina según ficha de ingreso; en indicaciones actuales figura insulina glargina 10 UI. No participa en otros estudios. Acompaña su hija Rosa Fuentes Leiva."
+NOTA-811,PAC-811,7,2,MED-01,"Mujer, 51 años. Prediabetes en 2015; DM2 confirmada en junio de 2019. HbA1c 7,4%. VFG 85. Metformina. Nunca ha estado en estudios clínicos."
+NOTA-812,PAC-812,7,1,MED-01,"Paciente de 64 años con DM2 de 12 años de evolución. HbA1c 9,6%. Creat 1,0 mg/dL. Metformina 850 c/12, empagliflozina. Se evaluará iniciar insulina en próximo control. Participó en un estudio de vacunas."

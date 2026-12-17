@@ -1,0 +1,31 @@
+nota_id,dificultad
+NOTA-961,HbA1c previa fuera de rango; la actual vale; insulina descartada solo por la lista de fármacos
+NOTA-962,insulina nombrada solo por marca dentro del relato
+NOTA-963,atraso menstrual con examen de embarazo aún sin resultado
+NOTA-964,"antigüedad del diagnóstico en meses, poco más de un año"
+NOTA-965,"HbA1c anterior en rango, la más reciente bajo el límite"
+NOTA-966,diagnóstico de menos de un año con antecedente largo de prediabetes
+NOTA-967,embarazo descartado por cirugía; antigüedad deducida de la edad al diagnóstico
+NOTA-968,"función renal solo con creatinina y examen de orina, sin VFG"
+NOTA-969,edad solo calculable por fecha de nacimiento; faltan semanas para el límite
+NOTA-970,ERC etapa 3 y estudio previo terminado hace más de seis meses
+NOTA-971,"estudio terminado hace pocos meses, escrito sin marcarlo como excluyente"
+NOTA-972,HbA1c en proceso; solo hay glicemia y una meta
+NOTA-973,"insuficiencia renal grave expresada como diálisis, sin cifra de VFG"
+NOTA-974,HbA1c en el límite superior; insulina transitoria ya suspendida; test negativo
+NOTA-975,diagnóstico inicial de tipo 2 corregido a LADA
+NOTA-976,participación en estudio previo sin fecha
+NOTA-977,"embarazo confirmado, escrito en lenguaje obstétrico abreviado"
+NOTA-978,antecedentes familiares de diálisis e insulina que no son del paciente
+NOTA-979,edad sobre el límite escrita en palabras
+NOTA-980,"paciente dice haber dejado la insulina y la receta vigente la mantiene, sin resolver"
+NOTA-981,insulina por tipo y esquema numérico dentro de la lista de fármacos
+NOTA-982,"HbA1c en el límite inferior, VFG cercana a 30 y estudio rechazado"
+NOTA-983,diabetes con fecha pero sin tipo
+NOTA-984,"HbA1c más reciente sobre el límite, con una previa en rango"
+NOTA-985,no aparece la edad ni la fecha de nacimiento
+NOTA-986,"edad en el límite inferior, cumplida días antes de la nota"
+NOTA-987,edad fértil con dispositivo intrauterino y sin test de embarazo
+NOTA-988,participación vigente en otro protocolo mencionada al pasar
+NOTA-989,tiene justo 50 años y el embarazo se descarta por menopausia
+NOTA-990,retiro de un estudio hace más de seis meses

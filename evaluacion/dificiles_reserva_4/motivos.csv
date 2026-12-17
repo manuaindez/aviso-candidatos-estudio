@@ -1,0 +1,31 @@
+nota_id,dificultad
+NOTA-701,"La HbA1c de junio está en rango, pero vale la última (7,4), bajo el límite de 7,5; el implante solo deja embarazo sin información, sin cambiar el descarte."
+NOTA-702,"Edad solo por fecha de nacimiento (65); HbA1c vigente justo en 7,5 con una antigua fuera de rango; diálisis e insulina son del hermano; el estudio previo terminó en 2023."
+NOTA-703,Solo hay creatinina y una ERC sin etapa: la guía pide sin_info en renal y no estimar la VFG.
+NOTA-704,"El paciente niega usar insulina, pero el médico verifica Toujeo (glargina) diaria: el uso está resuelto y es excluyente."
+NOTA-705,"Gestacional e insulina son de 2016; la tipo 2 tiene 14 meses desde la nota, la HbA1c está justo en 10,0 y el atraso se aclara con beta-hCG negativa."
+NOTA-706,"La edad no está escrita: la fecha de nacimiento da 76 años, uno sobre el límite."
+NOTA-707,Todo en el borde: 75 años y VFG 30 son aceptables; la Lantus es de la esposa y el ensayo ofrecido fue rechazado.
+NOTA-708,"El diagnóstico solo trae el año 2025, por lo que no se sabe si ya cumplió un año."
+NOTA-709,Los siete años son de prediabetes; la diabetes tipo 2 tiene solo 8 meses.
+NOTA-710,Con 50 años exactos el criterio de embarazo sí aplica y la histerectomía lo descarta; el diagnóstico se fecha por la cirugía de 2018 y la bomba es del hijo.
+NOTA-711,"El embarazo no se nombra con esa palabra, pero la ecografía con embrión y latidos lo confirma; la insulina es solo una posibilidad futura."
+NOTA-712,La receta vigente incluye NPH y el paciente dice haberla dejado; el médico declara que no lo pudo aclarar.
+NOTA-713,"Los datos del paciente y de su señora van entrelazados: la insulina, el estudio y la HbA1c de 6,9 son de ella."
+NOTA-714,No aparece una VFG: la diálisis peritoneal basta para dar por presente la insuficiencia renal grave.
+NOTA-715,Posible embarazo con test casero no interpretable y beta-hCG pendiente: no está ni confirmado ni descartado.
+NOTA-716,"Edad justo en 40, antigüedad deducible de la edad al diagnóstico y retiro de otro estudio hace unos 10 meses, más de los 6 exigidos."
+NOTA-717,"El estudio se menciona como de 2024, pero terminó el 28 de agosto de 2026, hace menos de 6 meses."
+NOTA-718,La tipo 2 del inicio fue corregida a LADA con anticuerpos: vale el diagnóstico corregido.
+NOTA-719,"Hay una meta, una glicemia capilar y la HbA1c del padre, pero la del paciente está pendiente y no tiene previas."
+NOTA-720,"Dictado sin puntuación ni cifras: todos los datos están en palabras, y todos cumplen."
+NOTA-721,Se menciona 40 años como algo futuro: por fecha de nacimiento aún tiene 39.
+NOTA-722,"Participó en un estudio ya terminado, pero no hay fecha de término, por lo que no se sabe si pasaron 6 meses."
+NOTA-723,Tipo 1 y LADA se plantearon y quedaron descartados; la insulina fue solo hospitalaria y está suspendida.
+NOTA-724,"El examen de junio (9,8) está en rango, pero el más reciente da 10,1, justo sobre el límite."
+NOTA-725,"La nota da 77 y 74 años, uno a cada lado del límite, y dice que no se puede resolver cuál vale."
+NOTA-726,"Faltan la HbA1c y el dato de otros estudios, pero la VFG actual de 28 descarta por sí sola, así que no corresponde revisar."
+NOTA-727,"La HbA1c de 6,4 fue anulada por el propio médico y vale 8,9; el embarazo se descarta con beta-hCG y no por la vasectomía."
+NOTA-728,"Diabetes sin tipo especificado, aunque la metformina sugiera tipo 2, y ninguna mención a otros estudios clínicos."
+NOTA-729,"La VFG de 24 y la hemodiálisis fueron de un episodio agudo recuperado; la inyección semanal es semaglutida, no insulina."
+NOTA-730,"La derivación dice DM2, pero el médico la corrige a diabetes pancreatopriva, que es otro tipo."

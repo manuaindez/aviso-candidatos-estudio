@@ -1,0 +1,1899 @@
+{
+ "d923a634c0e70bff9464fdfbc5aa91bf121a019c8c7915ba581e768045a57e93": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"58 a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg. 03/2015\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 8.4% (nov)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 64\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina NPH suspendida en 2022\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Niega participación en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.016192,
+  "tokens_entrada": 2377,
+  "tokens_salida": 224
+ },
+ "098e03b8b66d830cf9943ea10ac22f999b781c882cd749ef4df47e87ab88b32f": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"61 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes tipo 2 desde 2016\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c: 7,5 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 88\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Medicamentos: metformina, dapagliflozina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en otros estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005457,
+  "tokens_entrada": 2333,
+  "tokens_salida": 225
+ },
+ "a79677b2e9e8fdc989cb1d83a3eb5c38872025626d5b58dc42b809899e78ac90": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"66 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 de larga data (dg 2009)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,2%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 48 ml/min\"},\"insulina\":{\"estado\":\"cumple\",\"cita\":\"Usa Lantus 24 UI noche\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ha participado en protocolos de investigación\"}}",
+  "fin": "end_turn",
+  "usd": 0.005457,
+  "tokens_entrada": 2323,
+  "tokens_salida": 227
+ },
+ "3c683cff51fd219b4adb4fb0c4d8d90f32a0a67e9d4619bfe6ee75b1c16e5fc0": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"47 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 diagnosticada hace 6 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Hemoglobina glicosilada 8,1\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"Histerectomizada en 2019\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 92 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Recibe metformina y glibenclamida\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005733,
+  "tokens_entrada": 2322,
+  "tokens_salida": 241
+ },
+ "36133832d6739ac3ee85ea4b331a789c515e1031a088827c776061ce29b55d03": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"39 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 2018\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,8%\"},\"embarazo\":{\"estado\":\"sin_info\",\"cita\":\"DIU vigente\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 101\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Metformina + linagliptina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Sin participación en otros estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.008805,
+  "tokens_entrada": 2295,
+  "tokens_salida": 400
+ },
+ "faf52335a118f777a4f26594359a44ae395da39a3779b32108fd4b572a0ea802": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"70 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg. 2011\"},\"hba1c\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 59\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Metformina, losartán.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios.\"}}",
+  "fin": "end_turn",
+  "usd": 0.004873,
+  "tokens_entrada": 2322,
+  "tokens_salida": 198
+ },
+ "1a3e0acf04a0aa15d4efca107bfb6e208b9f1298268a61256bfadd27ce81b9d5": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"72 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 1998\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 7,9%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"hemodiálisis trisemanal\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina desde que inició diálisis\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.005241,
+  "tokens_entrada": 2309,
+  "tokens_salida": 219
+ },
+ "93de9fd4afa29e28a1fa8c57a45cd287775c51cfc942fbccdcb5bc2cbcc8f5d9": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Varón 55 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg en 2014\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,9% en octubre\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 77\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"En tratamiento con metformina y semaglutida\"},\"otro_estudio\":{\"estado\":\"cumple\",\"cita\":\"Terminó ensayo clínico de hipertensión en septiembre de 2026\"}}",
+  "fin": "end_turn",
+  "usd": 0.008489,
+  "tokens_entrada": 2316,
+  "tokens_salida": 380
+ },
+ "c450e7adcf85eadb041065d5d3f6687c8fa2484bab508be0f53a35fedb50c7b3": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"52 años\"},\"diagnostico\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,3 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 81\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Niega estudios clínicos previos\"}}",
+  "fin": "end_turn",
+  "usd": 0.008285,
+  "tokens_entrada": 2320,
+  "tokens_salida": 369
+ },
+ "7253fa4898cc7c51f309db604f5e1beb1a1ad9378a9181e02a04bc67f7d17f14": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"64 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 de 12 años de evolución\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,6%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"sin_info\",\"cita\":\"Creat 1,0 mg/dL\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Metformina 850 c/12, empagliflozina\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"Participó en un estudio de vacunas\"}}",
+  "fin": "end_turn",
+  "usd": 0.005553,
+  "tokens_entrada": 2332,
+  "tokens_salida": 230
+ },
+ "41757c6d3702fb205f4af2f0819eff10071d181524b12c364d5fd4f0c56bf581": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"51 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 confirmada en junio de 2019\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"HbA1c 7,4%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 85\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Metformina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca ha estado en estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.005217,
+  "tokens_entrada": 2308,
+  "tokens_salida": 218
+ },
+ "6accc48b4af65c94e89b48db3392f7958fb94245a22383f3984be3a3b06b15b3": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Nació el 14-02-1968\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (2013)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 10,0%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 45 mL/min\"},\"insulina\":{\"estado\":\"sin_info\",\"cita\":\"Niega uso de insulina según ficha de ingreso; en indicaciones actuales figura insulina glargina 10 UI\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.012333,
+  "tokens_entrada": 2342,
+  "tokens_salida": 567
+ },
+ "d581af4e5274e9eeeb3375f2f479c2c1ea98391664168ce1137a5206074b2918": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"71 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en enero de 2019\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,6 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 91 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006401,
+  "tokens_entrada": 2509,
+  "tokens_salida": 237
+ },
+ "5da0786d4caec982b460f8cbdc8598713bde6c2c7afd639ee51ab739748a7034": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente hombre de 49 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en octubre de 2026\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,6 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 90 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006621,
+  "tokens_entrada": 2504,
+  "tokens_salida": 249
+ },
+ "56b01b496c7f503784e6f0ea8e28195a3206fa8bfd945f391262a6af1690e30f": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"59 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en noviembre de 2023\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,6 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 80 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Participó en un estudio que terminó en enero de 2025\"}}",
+  "fin": "end_turn",
+  "usd": 0.009345,
+  "tokens_entrada": 2510,
+  "tokens_salida": 384
+ },
+ "fadf3620ff9a52a111959c864841c213a6c19849e7c1e7ac31ffc1f3fb416baa": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"57 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en noviembre de 2021\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,0 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 73 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Participó en un estudio que terminó en enero de 2025.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006589,
+  "tokens_entrada": 2516,
+  "tokens_salida": 245
+ },
+ "db1af67886f606da68b5fc5109d86cd3c50a7c06ec650ba7c7efcf1f9ed72179": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente mujer de 53 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en mayo de 2023\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"HbA1c 11,6 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 96 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006637,
+  "tokens_entrada": 2508,
+  "tokens_salida": 249
+ },
+ "3445f98e83614aa63e02d4f44b73236cfd590391d2915db51b9dfdf75b8898b2": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"45 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en julio de 2023\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,0 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 102 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006393,
+  "tokens_entrada": 2507,
+  "tokens_salida": 237
+ },
+ "ec4a5ae3c5f9e3def0a981aa18b3c57e6a36e43600eb0aa8e3110c83a8cec481": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"46 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en noviembre de 2019\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,8 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"Test de embarazo negativo\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 72 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"\"}}",
+  "fin": "end_turn",
+  "usd": 0.006353,
+  "tokens_entrada": 2507,
+  "tokens_salida": 235
+ },
+ "30d9b816f8148d98b57e97a2a9f5f0d73a2f7bb26b382a2db4770944c41817ee": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"42 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en febrero de 2023\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,9 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"Test de embarazo negativo\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 65 mL/min\"},\"insulina\":{\"estado\":\"cumple\",\"cita\":\"insulina glargina 20 UI cada noche\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006921,
+  "tokens_entrada": 2544,
+  "tokens_salida": 256
+ },
+ "5582c8b20a35a113fd9e54a734faf4a155023c1b322607af4338c5392f93bab8": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"64 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en mayo de 2024\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"HbA1c 6,1 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 85 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006485,
+  "tokens_entrada": 2515,
+  "tokens_salida": 240
+ },
+ "e6d96b38b1956458e30b264d05e9cd66b66f9ee74d84b21980a50fecdf0fec11": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente mujer de 50 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en septiembre de 2021\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,5 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"Test de embarazo negativo\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 99 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Participó en un estudio que terminó en enero de 2025\"}}",
+  "fin": "end_turn",
+  "usd": 0.009997,
+  "tokens_entrada": 2518,
+  "tokens_salida": 415
+ },
+ "5643cbc37df3e5b078c6df202af771173039e382d1b96ec5de96ad9e724469ad": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"43 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en septiembre de 2019\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,3 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"Test de embarazo negativo\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 108 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006725,
+  "tokens_entrada": 2525,
+  "tokens_salida": 250
+ },
+ "1a9b667fcdd605e0d005c730110eecd66cf6986a35779f7c7961e1d04497ae5d": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"51 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en junio de 2019\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,2 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 102 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina.\"},\"otro_estudio\":{\"estado\":\"cumple\",\"cita\":\"Participa actualmente en el estudio ABC-75.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006529,
+  "tokens_entrada": 2531,
+  "tokens_salida": 239
+ },
+ "91ab473103fe0a10b72a51e42d37c7acc33f1db30a02969602e44f9dbe8cd770": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"48 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en noviembre de 2024\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,8 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 73 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006449,
+  "tokens_entrada": 2511,
+  "tokens_salida": 239
+ },
+ "1d3c7c502c76cc9870c3dae859cc0114864f4ddc83485e4d149d3d38a8e5d8b4": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente mujer de 73 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"Diabetes mellitus tipo 1 desde 1995\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,7 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 87 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006433,
+  "tokens_entrada": 2502,
+  "tokens_salida": 240
+ },
+ "e04905ff15fccf2bd589c4463b06bf74232ee0b63139956c31a99c83879a72d6": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"66 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en julio de 2021\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,2 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 70 mL/min\"},\"insulina\":{\"estado\":\"cumple\",\"cita\":\"insulina NPH 18 UI en la mañana\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006533,
+  "tokens_entrada": 2502,
+  "tokens_salida": 245
+ },
+ "5874817729e0ae9a0d064d32c117a5a73c03e033902c634a2403d2b0a48ba7dd": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"Paciente mujer de 31 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en febrero de 2023\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,7 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"Test de embarazo negativo\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 109 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006929,
+  "tokens_entrada": 2526,
+  "tokens_salida": 260
+ },
+ "945369ef8a09d398491078da94166939da82c3737e12f392e9b2b6a0367e897f": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente mujer de 55 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en noviembre de 2019\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,6 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006317,
+  "tokens_entrada": 2508,
+  "tokens_salida": 233
+ },
+ "9057f1892abb36d66dc4e89c6f71f7f21c2f297de7657f67bdb60edd7711f9ba": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"47 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en marzo de 2023\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,7 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"Test de embarazo negativo\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 82 mL/min\"},\"insulina\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006421,
+  "tokens_entrada": 2494,
+  "tokens_salida": 241
+ },
+ "bd1b28412a971e20d5e5a3c52a260705e89f3b372ff3becee8a7498b2c4a1321": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente hombre de 49 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en julio de 2020\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,5 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 88 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006693,
+  "tokens_entrada": 2537,
+  "tokens_salida": 246
+ },
+ "dbe8a24f769e72ef1a1ca986690997c3872850550d8b3b68b7ae97a091b885e3": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"Paciente mujer de 38 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en octubre de 2019\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,2 %\"},\"embarazo\":{\"estado\":\"cumple\",\"cita\":\"Cursa embarazo de 26 semanas\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 81 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006973,
+  "tokens_entrada": 2522,
+  "tokens_salida": 263
+ },
+ "9b7236cbaffd8474041745ef070c4fd2518b182628af3e1da6cc423bdf80c008": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"50 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en abril de 2018\"},\"hba1c\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"Test de embarazo negativo\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 97 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.009333,
+  "tokens_entrada": 2527,
+  "tokens_salida": 380
+ },
+ "53aefdbff55f232fd8c14fb8a2841cdd33b68c2cd32b826111f482719b3f3402": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"41 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en abril de 2024\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,4 %\"},\"embarazo\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 106 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.009257,
+  "tokens_entrada": 2508,
+  "tokens_salida": 380
+ },
+ "3df917dcf4b48e7d2ef517a0de0f51f0058bb39e3f93675144650fa378afeb89": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"66 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en abril de 2020\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,1 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 86 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"cumple\",\"cita\":\"Participa actualmente en el estudio ABC-17\"}}",
+  "fin": "end_turn",
+  "usd": 0.006561,
+  "tokens_entrada": 2539,
+  "tokens_salida": 239
+ },
+ "9f308424fff8164c179814c45d59ac4a780c051ea640d37176c9f4d043a0b0fe": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente mujer de 60 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en octubre de 2023\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,3 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"VFG estimada 19 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006553,
+  "tokens_entrada": 2507,
+  "tokens_salida": 245
+ },
+ "b42503de11752f5940ba372f5aded577e60f5700eca0aef1554232765a09b2dd": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"64 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en septiembre de 2026\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,1 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 55 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.009401,
+  "tokens_entrada": 2539,
+  "tokens_salida": 381
+ },
+ "cd9f5ef236dcdc4eac593c639632f42414d0eee63a0836409e273285975c8a9a": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"55 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en mayo de 2018\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,1 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"VFG estimada 14 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006377,
+  "tokens_entrada": 2508,
+  "tokens_salida": 236
+ },
+ "8b91bec2861dddaeeb1c271eaa24c169269d19df3b3717acb0e88e20c41e3ba6": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"52 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en enero de 2020\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,8 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 62 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006369,
+  "tokens_entrada": 2501,
+  "tokens_salida": 237
+ },
+ "0f183f29c9d7749e0e5862584de6ade090e1f8a65b117d7dd41b134d3b1df99a": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"63 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en agosto de 2021\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,2 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 104 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006417,
+  "tokens_entrada": 2508,
+  "tokens_salida": 238
+ },
+ "467fa3b8e5fb585bce0aaaa5ec1166e90fc97c2955b74c8af4b95ca4c5f55314": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"Paciente mujer de 82 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 diagnosticada en agosto de 2020\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,5 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 93 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006649,
+  "tokens_entrada": 2511,
+  "tokens_salida": 249
+ },
+ "a1d191ba598e17d11732c83d2f28745e15037bc60f9a8e719a0cae2cc00e8a17": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"61 años\"},\"diagnostico\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,3 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 86 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.005833,
+  "tokens_entrada": 2507,
+  "tokens_salida": 209
+ },
+ "882380d0c83cb83c564e96bc0a87d5a82a6a6184693734e35604b8af28e4ae39": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"61 a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2014\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"la de la semana pasada llegó en 10,4 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 77\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No se ha pinchado nunca insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en protocolos de investigación.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006125,
+  "tokens_entrada": 2495,
+  "tokens_salida": 226
+ },
+ "e9bf641b8f7afdbbf997618e44337fa87e781bf9f7cb7df964af20248fc32fdf": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"68 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 15 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,3%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 64\"},\"insulina\":{\"estado\":\"cumple\",\"cita\":\"Tresiba 22 U al acostarse\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en ningún estudio clínico\"}}",
+  "fin": "end_turn",
+  "usd": 0.005905,
+  "tokens_entrada": 2490,
+  "tokens_salida": 216
+ },
+ "824cfc555be658fb4d99c0350db57d8959c83f2fea8e1d808740d4b36d12e873": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"63 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM tipo 2 de larga data (dg. 2009)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 7.9%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 81 ml/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"se suspendió en marzo de este año y desde entonces solo orales\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"nunca ha participado\"}}",
+  "fin": "end_turn",
+  "usd": 0.006181,
+  "tokens_entrada": 2469,
+  "tokens_salida": 234
+ },
+ "346a59245edfc0cd6c5e6be56a25334efc3d50b2b3ec839da6aa05e0ad07495a": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"47 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg. en 2020\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c de este mes 7,5 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"test de embarazo hoy en box: negativo\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe >90\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina no.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Estudios clínicos: no.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006093,
+  "tokens_entrada": 2472,
+  "tokens_salida": 229
+ },
+ "ac11c718faee07f784f78680c548ff88e87a431c17da04dbe337cd199971a99a": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"55 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg. agosto 2017\"},\"hba1c\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 88\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa ni ha participado en estudios.\"}}",
+  "fin": "end_turn",
+  "usd": 0.005633,
+  "tokens_entrada": 2482,
+  "tokens_salida": 204
+ },
+ "7207894f928b8067fc88215b198045b38d578a79d43b366d203f54fc4bcbedfd": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"70 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (dg. 2003)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 10,0 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 30 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Niega uso de insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Niega participación en ensayos clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006085,
+  "tokens_entrada": 2500,
+  "tokens_salida": 223
+ },
+ "9848e42b8df1a56bcaf0abbd0b581561476beef10413df08c0a0d8f26a2f5d0a": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"58 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"se corrige el diagnóstico, corresponde a LADA\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,6% (nov 2026)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 94\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"todavía sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ha estado en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006149,
+  "tokens_entrada": 2471,
+  "tokens_salida": 232
+ },
+ "40ea62ea251a2ed4f32eee07762bd8bfd06f31e1fdfc81fd76587a8ab85b3641": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"F. nac. 03/11/1950\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 conocida desde el 2005\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,8 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 58 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No insulinorrequirente, nunca la ha usado\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No integra estudios de fármacos\"}}",
+  "fin": "end_turn",
+  "usd": 0.010669,
+  "tokens_entrada": 2481,
+  "tokens_salida": 456
+ },
+ "2825618e0abc6d09be426ed9166a4eb97bda14eef44e3dda990794ae2ac67dd2": {
+  "respuesta": "{\"edad\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2, ésta última diagnosticada el 2012\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 8,8 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"sin_info\",\"cita\":\"Creatinina 1,8 mg/dL, el laboratorio no informó la VFG\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"no participa en investigaciones clínicas\"}}",
+  "fin": "end_turn",
+  "usd": 0.012385,
+  "tokens_entrada": 2500,
+  "tokens_salida": 538
+ },
+ "2184fb1a0742914279ff1facdd3fbc2279c4354a2b68229bb34a553cd757a169": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Pcte de 52 años\"},\"diagnostico\":{\"estado\":\"sin_info\",\"cita\":\"Debut de DM2 el 2025\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"hemoglobina glicosilada 8,0\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"filtrado 102\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"nunca lo han invitado a alguno\"}}",
+  "fin": "end_turn",
+  "usd": 0.006021,
+  "tokens_entrada": 2474,
+  "tokens_salida": 225
+ },
+ "0517318f7504797cd34d152e6d0ba907347785cf38c0baafad72ef4cb3af82d2": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"66 a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 + HTA de más de 20 años de evolución\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,7% de noviembre 2026\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"ERC etapa 4\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina desde siempre\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.006049,
+  "tokens_entrada": 2471,
+  "tokens_salida": 227
+ },
+ "58d1a1d6267522c284ced25a998a6ec6bf1f87f6592365baba6015a0abc5b62b": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"57 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 diagnosticada hace 6 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Última A1c 8,4% (10/11)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 85\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"metformina 1 g c/12 h y pioglitazona 15 mg, sin otros remedios\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006449,
+  "tokens_entrada": 2481,
+  "tokens_salida": 245
+ },
+ "0d753e0e855b96f4580510fd6252ca3db22d05f5e35553dd231f452a9e7d3420": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"44 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2018\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 7,9 % hace un mes\"},\"embarazo\":{\"estado\":\"sin_info\",\"cita\":\"Embarazo posible, no descartado\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 108\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"jamás insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en protocolos clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006045,
+  "tokens_entrada": 2480,
+  "tokens_salida": 225
+ },
+ "78ecaae6e502d733136ecf7d39632706e0cb899d2b47fe28add23acb2ff65f03": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Hombre de 64 a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg en mayo 2011\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8.1 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 71\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina: no\"},\"otro_estudio\":{\"estado\":\"cumple\",\"cita\":\"la última visita y cierre fue el 28 de agosto de 2026\"}}",
+  "fin": "end_turn",
+  "usd": 0.010473,
+  "tokens_entrada": 2487,
+  "tokens_salida": 445
+ },
+ "2f827b8f1c071d18f70069a89405b6b16163c33c7f8e12a1faddd2bbb972a3cd": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"72 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 del año 2010\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,7 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 49 ml/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"terminado en abril de 2026; desde ahí ninguno más\"}}",
+  "fin": "end_turn",
+  "usd": 0.009265,
+  "tokens_entrada": 2480,
+  "tokens_salida": 386
+ },
+ "78086627863bd8bb130714390f26f3808261e80f5e8b59571df5adecce40051b": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"cuarenta años recién cumplidos\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace tres años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Glicosilada de noviembre en 9,2 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 115\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No ha usado insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en ensayos clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006145,
+  "tokens_entrada": 2485,
+  "tokens_salida": 229
+ },
+ "4a12aef3f1dfc28bb87892ba6dd46c26a2a3e6d5929a9f69c0a73da56dc3db47": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"paciente de 60 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"desde 2016, año en que se diagnosticó su DM2\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"noviembre 2026 7.4\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 92\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca ha requerido insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ingresó a ningún estudio clínico\"}}",
+  "fin": "end_turn",
+  "usd": 0.006305,
+  "tokens_entrada": 2485,
+  "tokens_salida": 237
+ },
+ "4cbca0a53445a90b955dc5b7f971edd2a94ee6ba4169bc00ba1de09a5b96ec29": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"59 años\"},\"diagnostico\":{\"estado\":\"sin_info\",\"cita\":\"no sabe qué tipo le dijeron\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,5%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 79\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No se inyecta insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ha entrado a estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006017,
+  "tokens_entrada": 2498,
+  "tokens_salida": 220
+ },
+ "4e2f33e94682ef38c4bfb27b97385d506a676d1fccff0a0b2aa78f6f3f4fa97d": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"41 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 pregestacional, dg. 2019\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c del 19/11/2026: 7,6 %\"},\"embarazo\":{\"estado\":\"cumple\",\"cita\":\"Gestante de 41 años, 11+3 sem por eco precoz\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 120\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Aún no recibe insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Ningún estudio clínico actual ni previo\"}}",
+  "fin": "end_turn",
+  "usd": 0.006645,
+  "tokens_entrada": 2485,
+  "tokens_salida": 254
+ },
+ "4a0d92768a92e9b224918dee0ff532104fb7c94d18d7775c3418ca5c445bc6c5": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"49 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"DM2 pesquisada hace 8 meses\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"la de ahora 8,2 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 97\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin uso de insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Estudios clínicos: niega\"}}",
+  "fin": "end_turn",
+  "usd": 0.006001,
+  "tokens_entrada": 2489,
+  "tokens_salida": 221
+ },
+ "f1f691112a6d55f8684dae98f2871fa4d27514ad8a082f272ff5fdbaaf43bc69": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Pcte 65 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2007\"},\"hba1c\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 69\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina no usa\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en investigación clínica\"}}",
+  "fin": "end_turn",
+  "usd": 0.005657,
+  "tokens_entrada": 2493,
+  "tokens_salida": 203
+ },
+ "37d26b1f3bda7fe25b2b270c3f0c0145addeb5f61019db102688fed19656e5c8": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Hombre, 69 años.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 del 2008\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,9 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 52 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No recibe insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está ni ha estado en estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006105,
+  "tokens_entrada": 2495,
+  "tokens_salida": 225
+ },
+ "68d1fa92698acc2ad878044d22d0a8b5d57800b0d4b76a711d8f74c8082bf9ca": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"Treinta y nueve años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 de inicio precoz, dg en 2017\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 9,4 % en octubre\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 121\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Sin participación en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006057,
+  "tokens_entrada": 2458,
+  "tokens_salida": 230
+ },
+ "7cd95a7ac5b09df1f84685d8a30101aed029ffd89096aa401b1ad25065f8f2d6": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"49 a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg. octubre 2015\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 8,3 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"histerectomizada el 2022\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 99\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina propiamente tal, nunca.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en ningún estudio.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006109,
+  "tokens_entrada": 2476,
+  "tokens_salida": 229
+ },
+ "23d0744d77430a076482f679ab6a9a025c4a0cff54fff45726b72142d0b7863f": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"67 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2, conocida desde 2006\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,0%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 60\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina (-)\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"participó en un ensayo clínico de un remedio para la presión en otra ciudad, no se acuerda cuándo fue\"}}",
+  "fin": "end_turn",
+  "usd": 0.006373,
+  "tokens_entrada": 2487,
+  "tokens_salida": 240
+ },
+ "a9a211cac4ab4e437ec35a8ff2aa5e65485151b563a1d77ca83a9fe1e4b7ccb9": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"73 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 2001\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 8,0 (13-nov-2026)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 46\"},\"insulina\":{\"estado\":\"cumple\",\"cita\":\"NPH 18 U AM y 10 U PM\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"\"}}",
+  "fin": "end_turn",
+  "usd": 0.005661,
+  "tokens_entrada": 2474,
+  "tokens_salida": 207
+ },
+ "33ef41c0d2b239ce8affe04558f40e07b4efac42ceda80ac304946c8251fdaa6": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"62 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg. en 2004\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 9,8 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 74\"},\"insulina\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.005533,
+  "tokens_entrada": 2472,
+  "tokens_salida": 201
+ },
+ "6f480aebec5292c6d38c71a56b1a29c8a9c1f99783735bd496d6b4b985c975b0": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"60 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2000\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,2%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"28 en el examen del 1/12/2026\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.005905,
+  "tokens_entrada": 2490,
+  "tokens_salida": 216
+ },
+ "10e99f51f55501132cf445abffa1185a463de093153ed1ab2a832e6c053a9b97": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Nacido el 28 de diciembre de 1950\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 pesquisada en 1999\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"hemoglobina glicosilada 8,1%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 57 mL/min/1,73\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Niega insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Niega ser parte de alguna investigación clínica\"}}",
+  "fin": "end_turn",
+  "usd": 0.011265,
+  "tokens_entrada": 2485,
+  "tokens_salida": 485
+ },
+ "4a8bb545503801b3ceb79a0faf198c5046efa65d7f9f881ae4801db96bcc296f": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"50 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 confirmada en 2018\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 7.7\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"Menopausia a los 48\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 90\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"se retiró postparto y no ha vuelto a usar\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.008809,
+  "tokens_entrada": 2476,
+  "tokens_salida": 364
+ },
+ "65402e41e35ce3ab4df8a1f21a761301f1d2f8d2d34565fe09f7152da0f587ad": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"56 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 de 2012\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Glico 8,7 (2/12)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"filtrado glomerular 83\"},\"insulina\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Investigación: nunca reclutado\"}}",
+  "fin": "end_turn",
+  "usd": 0.005613,
+  "tokens_entrada": 2462,
+  "tokens_salida": 207
+ },
+ "6409fb1e024e6738837995129903a95cc8f928b8b4aafde78a559cda62ea88d6": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"54 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde el 2016\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Hb glicosilada 7,9 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 89\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulinoterapia\"},\"otro_estudio\":{\"estado\":\"cumple\",\"cita\":\"Sigue yendo cada mes a la clínica donde le dan las cápsulas del ensayo\"}}",
+  "fin": "end_turn",
+  "usd": 0.006193,
+  "tokens_entrada": 2467,
+  "tokens_salida": 235
+ },
+ "f1a9296db5fbca86e53e755cb10c2cb38e3100c6848fc0713893e96124851b11": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"55 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"diabética tipo 1\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Hemoglobina glicosilada 7,7 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 88\"},\"insulina\":{\"estado\":\"cumple\",\"cita\":\"con bomba de insulina los últimos 4 años\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en investigaciones\"}}",
+  "fin": "end_turn",
+  "usd": 0.005933,
+  "tokens_entrada": 2467,
+  "tokens_salida": 222
+ },
+ "15d87660b20f54a1db2f0a04a35e14fe9d9ff185e8c35094a252de92ec810db0": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"51 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg. 2019\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"hoy 9,1\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"CKD-EPI 104\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina no ha sido necesaria\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"De ensayos clínicos, nada\"}}",
+  "fin": "end_turn",
+  "usd": 0.005821,
+  "tokens_entrada": 2464,
+  "tokens_salida": 217
+ },
+ "eff0e5de7ad8dfb498fe736da9648c4d332b9f57a57ae0cdb80f1bc64f088174": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Señora de 71 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"diabética tipo 2 hace unos 20 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Hemoglobina glicada de la semana pasada: 9,6 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 66\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Le ofrecí partir con insulina basal y no aceptó\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Tampoco es voluntaria de ningún estudio\"}}",
+  "fin": "end_turn",
+  "usd": 0.006577,
+  "tokens_entrada": 2458,
+  "tokens_salida": 256
+ },
+ "80b30e14303e9c4fbd51b2e9334c380afe3918a808e9e2e77e4f3b0cde38ed1c": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"43 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 con diagnóstico en marzo del 2021\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,0 % (30/11)\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"< 1 mUI/mL, se descarta gestación\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 111\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca se ha tratado con insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Ningún ensayo clínico en su historia\"}}",
+  "fin": "end_turn",
+  "usd": 0.006613,
+  "tokens_entrada": 2477,
+  "tokens_salida": 254
+ },
+ "dc2e65624c9202ca13905709412dd8eb21dc70a16bf2a73376a94e326c93fbf6": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"78 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (2002)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"glicosilada 8,2 % hace tres semanas\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"filtración 55 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está incluida en ningún estudio.\"}}",
+  "fin": "end_turn",
+  "usd": 0.005929,
+  "tokens_entrada": 2466,
+  "tokens_salida": 222
+ },
+ "8cab6ee21ef14343fc14352adbc56fa77c42e92c8f2cf8a7e0ec4e08c3c1de8e": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Pcte 63 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 del año 98\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7.8 % tomada el 11 de noviembre\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"en peritoneodiálisis desde febrero\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no se inyecta insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No pertenece a ningún protocolo de investigación\"}}",
+  "fin": "end_turn",
+  "usd": 0.006337,
+  "tokens_entrada": 2473,
+  "tokens_salida": 241
+ },
+ "acd2f7c98a45ce3240a8cb3559fa0e3223fcb1249dd6b94847ae7fef3921f972": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Mujer 69 años\"},\"diagnostico\":{\"estado\":\"sin_info\",\"cita\":\"DM2 conocida, no consta desde cuándo\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1C 7,7 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 73\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No requiere insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ha sido parte de estudios con medicamentos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006153,
+  "tokens_entrada": 2487,
+  "tokens_salida": 229
+ },
+ "c15d82820d9b30e114c9acb5050afb3a0067a81419f49c219bbb203aacb4d624": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"67a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (2005)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 7,9\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 62\"},\"insulina\":{\"estado\":\"cumple\",\"cita\":\"Toujeo 30 AM\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No es parte de ningún estudio.\"}}",
+  "fin": "end_turn",
+  "usd": 0.005533,
+  "tokens_entrada": 2457,
+  "tokens_salida": 204
+ },
+ "ba616d7d7cd255fdd2f20f7e17281aa0218e004ea533d943449c4d4e17bc229d": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"74 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus 2 desde 1997\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"hemoglobina glicosilada 8,5 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG calculada 47\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"insulina no tiene indicada\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"El 2023 completó un estudio de una crema para úlceras del pie y después no entró en otros\"}}",
+  "fin": "end_turn",
+  "usd": 0.006525,
+  "tokens_entrada": 2480,
+  "tokens_salida": 249
+ },
+ "68e67507a82dd8d2c2df62381af566b3f9fdb32e81ed0ace8cac1d5c7989d68c": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"46 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Es diabética tipo 2 desde los 39\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"glicada 8,4 %\"},\"embarazo\":{\"estado\":\"sin_info\",\"cita\":\"Usa implante subdérmico\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 101\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca la han incorporado a una investigación\"}}",
+  "fin": "end_turn",
+  "usd": 0.006069,
+  "tokens_entrada": 2481,
+  "tokens_salida": 226
+ },
+ "1e0a69f58c3048e74ac528cf99d74352e1b94d5ec66bd3b7a17119a4dcb228c0": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"59 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2, dg. hace 11 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"La glicosilada del ingreso fue 9,3 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 79\"},\"insulina\":{\"estado\":\"cumple\",\"cita\":\"NovoRapid antes de almuerzo y comida, 6 unidades cada vez, y así sigue\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No forma parte de estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.006413,
+  "tokens_entrada": 2477,
+  "tokens_salida": 244
+ },
+ "7c14311b1360ce892c6ae9022fffcbc0302b24b49db6d1098e1b488f409d607e": {
+  "respuesta": "{\"edad\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2: dg 2014\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 8,1 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 95\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina a la fecha\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Pregunto por ensayos clínicos, responde que jamás\"}}",
+  "fin": "end_turn",
+  "usd": 0.005933,
+  "tokens_entrada": 2487,
+  "tokens_salida": 218
+ },
+ "4e4bb4892fea473382a38a16508206cf37436e3b580258ef2af34adc1056c305": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"53 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"Antecedente de prediabetes desde 2020\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"HbA1c 6,2 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 107\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ha estado en ensayos\"}}",
+  "fin": "end_turn",
+  "usd": 0.005785,
+  "tokens_entrada": 2450,
+  "tokens_salida": 218
+ },
+ "7f64169abf558ab4e68f0d9c8d068bcfc25c9dce6dcb025c02025790f029e2df": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"57 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 9 años\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"Glicada 6,9 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 98\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"insulina jamás\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está enrolado en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005613,
+  "tokens_entrada": 2452,
+  "tokens_salida": 209
+ },
+ "403ae1b3c71f39ef7749357f4993ebe79aaedea480a6dee55e882249e772b4f2": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Mujer de 66 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabética tipo 2 diagnosticada el 2008\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,9 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"ERC 3a\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"el manejo es sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ha firmado consentimiento para ningún estudio\"}}",
+  "fin": "end_turn",
+  "usd": 0.010581,
+  "tokens_entrada": 2479,
+  "tokens_salida": 452
+ },
+ "f2db64451aecd574e2f34943bddcbbfdbebf3a274cf9581cb47f6b56b4b05609": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"61 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 pesquisada en 2017\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c capilar en la ronda: 8,8 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No se coloca insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No la han contactado para ningún estudio.\"}}",
+  "fin": "end_turn",
+  "usd": 0.005853,
+  "tokens_entrada": 2467,
+  "tokens_salida": 218
+ },
+ "77a07a9f6ebbb9e2f6053e991411fbb567be97a53bf0b6c2a678f817a54298da": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Cumplió 75 años en octubre\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes 2 de 30 años de evolución\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,3 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 51\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina: nunca\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Ensayos: nunca\"}}",
+  "fin": "end_turn",
+  "usd": 0.006057,
+  "tokens_entrada": 2478,
+  "tokens_salida": 226
+ },
+ "2c4f3edaf6c8d130e38d8c7700d70380b5486e9e3143121f82543420b0a17f84": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"58 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2011\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"glicosilada 7,6 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 84\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"insulina no\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"En su propio caso, nada de ensayos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.005705,
+  "tokens_entrada": 2475,
+  "tokens_salida": 209
+ },
+ "0cb36c0818cae4a8a87627bddd4d1f67ca6ccdb901121268fe792b206e46f8aa": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"64 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"Se le hizo el diagnóstico de diabetes tipo 2 el 12 de mayo de 2026\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Hemoglobina glicosilada 7,8 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 86\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No ha necesitado insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca ha sido voluntaria en investigación\"}}",
+  "fin": "end_turn",
+  "usd": 0.009881,
+  "tokens_entrada": 2489,
+  "tokens_salida": 415
+ },
+ "979fbeb7157309f65dddb0871c6fef8ef8d052b014c1c5aab38dd71364673d63": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"60 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 diagnosticada en 2010\"},\"hba1c\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 76\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"De insulina, nada.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Estudios clínicos: ninguno.\"}}",
+  "fin": "end_turn",
+  "usd": 0.005657,
+  "tokens_entrada": 2483,
+  "tokens_salida": 205
+ },
+ "a0c7c8f2058f2c97593ca52fcdb68fdceee1fd9934a7002f6e48c4fcc19c1c93": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"42 a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 5 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,1 % del 16/11/2026\"},\"embarazo\":{\"estado\":\"cumple\",\"cita\":\"Matrona confirma gestación de 8 semanas por ecografía\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 117\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina hasta ahora\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa de investigaciones\"}}",
+  "fin": "end_turn",
+  "usd": 0.011217,
+  "tokens_entrada": 2473,
+  "tokens_salida": 485
+ },
+ "044b580e6549a04c4b11950c7170b3aeb6071b33c18fac6bdd7bfd466bdf2776": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"53 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde hace 7 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,4 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 93\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"\"}}",
+  "fin": "end_turn",
+  "usd": 0.005481,
+  "tokens_entrada": 2474,
+  "tokens_salida": 198
+ },
+ "2df4de5086c992278d674f6e779648246b1e366d57b28a08114f8e38acdf4742": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Pcte. 70 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (2013)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Glicosilada 8,0 % de octubre\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 68\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No está con insulina\"},\"otro_estudio\":{\"estado\":\"cumple\",\"cita\":\"Se retiró en septiembre de 2026 del protocolo de un anticuerpo para el asma\"}}",
+  "fin": "end_turn",
+  "usd": 0.009089,
+  "tokens_entrada": 2481,
+  "tokens_salida": 377
+ },
+ "9717708ed0859908c54d4894102d49de409c1debc8e4f15f57f8d7fd371e3337": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"72 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 e HTA desde los noventa\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,4 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"CKD-EPI 29\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No es usuario de insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ha participado en pruebas de medicamentos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006029,
+  "tokens_entrada": 2486,
+  "tokens_salida": 223
+ },
+ "41a41b9072ab491ba94ab233e218ce7fe0b4dce6abd9ee989b88ff43e3647c78": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Tiene 62\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"diabético tipo 2 desde los 51\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,0 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 91\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina no ha usado.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Sin estudios clínicos, ni actuales ni pasados.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006129,
+  "tokens_entrada": 2481,
+  "tokens_salida": 229
+ },
+ "746be82a8f2d05bd3c3129e2fa36bce03a00d81ed755e983206b8c393e3a7b14": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"45 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"El diagnóstico de DM2 se hizo en noviembre de 2025\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1C 7,7 % (9/12)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 109\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca requirió insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Estudios con fármacos, ninguno\"}}",
+  "fin": "end_turn",
+  "usd": 0.015113,
+  "tokens_entrada": 2477,
+  "tokens_salida": 679
+ },
+ "08870959f6528bb99cd67b99727627d607a2460fbd1e017a39d0511b4d8d2dcd": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"52 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (dg 2018)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,2\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 105\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Medicamentos actuales: metformina 1000 c/12 h, sitagliptina 100/día, topiramato 50 noche, sumatriptán SOS\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"dice que no, ni antes ni ahora\"}}",
+  "fin": "end_turn",
+  "usd": 0.011945,
+  "tokens_entrada": 2495,
+  "tokens_salida": 517
+ },
+ "3a72fefbcf50bdfe5feb611196ae5877dfb19d54ec8a6f78223143c8749c155f": {
+  "respuesta": "{\"edad\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2009\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,8 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"TFG 59\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No interviene en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.011565,
+  "tokens_entrada": 2505,
+  "tokens_salida": 496
+ },
+ "5bb06f33653d99156a77aac1dec39f0ca47eb60be87abee78d9f247a20085746": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"63a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg 2014\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 8.1 (nov)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 54\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Tto actual: MTF 850 c/12h, glimepirida 2 mg/d, losartán 50 c/12h, ATV 20 noche\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Estudios clínicos: nunca\"}}",
+  "fin": "end_turn",
+  "usd": 0.006497,
+  "tokens_entrada": 2458,
+  "tokens_salida": 252
+ },
+ "41e2cd726370edbd77a5caf07d99c3887266a8ee8c7de33de70583d038212164": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente de 66 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"conocido DM 2 desde 2017\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"se repitió el 18 de noviembre y bajó a 7,2%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"filtrado de 79\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no usa insulina ni la ha usado\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Tampoco está inscrito en ningún estudio\"}}",
+  "fin": "end_turn",
+  "usd": 0.006433,
+  "tokens_entrada": 2467,
+  "tokens_salida": 247
+ },
+ "08bf70b32ca78928484e962e47774c48013e31e639993e0dac007f586edb57dc": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"57 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabética tipo 2 desde hace unos 16 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"La hemoglobina glicosilada de la semana pasada salió en 8,3%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 81\"},\"insulina\":{\"estado\":\"cumple\",\"cita\":\"se coloca 18 unidades de Basaglar al acostarse\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Le pregunto si está en algún estudio de investigación y dice que no\"}}",
+  "fin": "end_turn",
+  "usd": 0.006717,
+  "tokens_entrada": 2473,
+  "tokens_salida": 260
+ },
+ "52775e2e152af00f5de75356d4cd2fe0a309087adde440aa9b32cfef90427b21": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Pcte de 52 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 pesquisada en EMPA hace 14 meses\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,8\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG >90\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No requiere insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ha estado en ensayos clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006129,
+  "tokens_entrada": 2486,
+  "tokens_salida": 228
+ },
+ "fbdb90897f5ef6c1ca44a24cba7d49c1f430e1962d678587a698efb198722843": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"43 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg en mayo 2021\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,9 % (24-11-26)\"},\"embarazo\":{\"estado\":\"sin_info\",\"cita\":\"FUR 22 de octubre, refiere atraso\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 103\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no se inyecta nada\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Niega participar en protocolos de investigación\"}}",
+  "fin": "end_turn",
+  "usd": 0.006393,
+  "tokens_entrada": 2487,
+  "tokens_salida": 241
+ },
+ "50072a5d4e3c707a5efe99b4abb412875e09f48fda4f5e785e2f0f9f1a6ba6f4": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"44 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"diabetes tipo 2 desde los 35\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 9,2\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"histerectomía total en 2022\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 97\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"por ahora no quiere y no se inicia\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa ni ha participado en investigaciones\"}}",
+  "fin": "end_turn",
+  "usd": 0.006173,
+  "tokens_entrada": 2472,
+  "tokens_salida": 233
+ },
+ "d39902d4b5e11a08978fc05a1496bcf66e2a51603ef75e562df019745a785fad": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"70 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (dg. agosto 2009)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,6 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"responde que no está en ninguno\"}}",
+  "fin": "end_turn",
+  "usd": 0.005673,
+  "tokens_entrada": 2492,
+  "tokens_salida": 204
+ },
+ "d4fdbd897d2486441e9376b8b954fed76904d8b6de77885ea37c1a333ccde332": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"61 a\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"DM2 confirmada recién en marzo de este año\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7.7 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 88\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina: no\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Otros estudios clínicos: no participa\"}}",
+  "fin": "end_turn",
+  "usd": 0.009965,
+  "tokens_entrada": 2480,
+  "tokens_salida": 421
+ },
+ "bc2e1c316bbe1da745b7fffc2a12332c667af89de833eb5db552ff617b8e5a66": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"F. nac. 28/01/1987\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 diagnosticada en 2020\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,4%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 112\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Él solo con metformina 1 g c/12 h y sitagliptina 100\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ha participado en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.011337,
+  "tokens_entrada": 2473,
+  "tokens_salida": 491
+ },
+ "e39693390ae8e79be0c27ebff9b1822030788e1826721f9a892617688c4d766c": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"55 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde feb-2018\"},\"hba1c\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 101\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin uso de insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005445,
+  "tokens_entrada": 2470,
+  "tokens_salida": 197
+ },
+ "f76d07a3a825c30a912fb36aa3c98f36c64a68056abe785cc6ac5a07239e498e": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"tiene 75 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Su diabetes tipo 2 data de 1998\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"la hemoglobina glicosilada fue 8,0%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 38\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca ha necesitado insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"terminó en marzo de 2026\"}}",
+  "fin": "end_turn",
+  "usd": 0.010177,
+  "tokens_entrada": 2493,
+  "tokens_salida": 429
+ },
+ "2558242f5e0e9f9e8610b764cc24fcbf5d7d9d2a1bf9bcb92ba622f0594141bb": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Mujer 68a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 ~12 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 8.4\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 67\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"S/ insulina\"},\"otro_estudio\":{\"estado\":\"cumple\",\"cita\":\"la dieron de alta del protocolo en septiembre recién pasado\"}}",
+  "fin": "end_turn",
+  "usd": 0.008813,
+  "tokens_entrada": 2482,
+  "tokens_salida": 363
+ },
+ "7cc32a42cb6952467751081b3951440d3e85cc001695dd65feb6f3dcc6845279": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Hombre de 62 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM tipo 2 de 20 años de evolución\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,6 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"en hemodiálisis lun-mié-vie\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"NPH, que se suspendió al entrar a diálisis\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006433,
+  "tokens_entrada": 2482,
+  "tokens_salida": 244
+ },
+ "1d0001c88eab3780bb92c6d88bcfba19f32f91d0e1cfda38b228db5d2069d7be": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"47 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (2016)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 10,0% del 30/11\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"test de embarazo de hoy (-)\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 92\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"se suspendió y no la ha vuelto a usar\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006217,
+  "tokens_entrada": 2478,
+  "tokens_salida": 234
+ },
+ "7b308a93a887e71a110d2b4920cae4b2fe52f04f89dfe79951ca480d39d0aa73": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente de 48 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"Se corrige diagnóstico: diabetes tipo LADA\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,9%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 99\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Aún sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Niega participación en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006153,
+  "tokens_entrada": 2472,
+  "tokens_salida": 232
+ },
+ "27b3c9d927acaf69a5ac9ad82b7e136d011a33be024388e5940342cd8931b0d3": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"64 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (2012)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 8,2 % de este mes\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 71 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina no.\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"\"}}",
+  "fin": "end_turn",
+  "usd": 0.005481,
+  "tokens_entrada": 2464,
+  "tokens_salida": 200
+ },
+ "b9431ed896bd35323db8f1940dedbe838ddc7a0b9624836f02790840e7ff8234": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"41a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 pregestacional, dg 2019\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 7.5\"},\"embarazo\":{\"estado\":\"cumple\",\"cita\":\"cursa 11+3 sem por eco precoz\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 110\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina a la fecha\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en ningún estudio clínico\"}}",
+  "fin": "end_turn",
+  "usd": 0.006125,
+  "tokens_entrada": 2475,
+  "tokens_salida": 230
+ },
+ "abb5610d7cd7b838fbef521be7b1add554f0a1b835ab32a8d0e8bd9ce40c3549": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"58 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 diagnosticada en octubre de 2015\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Glicosilada 8,7 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 85\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Él no se inyecta insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Estudios de investigación: ninguno.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006033,
+  "tokens_entrada": 2477,
+  "tokens_salida": 225
+ },
+ "50d3159fe3c848ecdc9b75ac7fef91ae7171df1df3f73724e1813366dbf42f8b": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"de setenta y siete años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus 2 de larga data, al menos desde 2005\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Última HbA1c 7,9% (octubre)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 49\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no se administra insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.006145,
+  "tokens_entrada": 2460,
+  "tokens_salida": 234
+ },
+ "d42ad9eec230a47584f4691a7050fc513ee953cafeca53788e634813496595c2": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"67 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (dg 2008)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9.1 (1/12/26)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 58\"},\"insulina\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en protocolos\"}}",
+  "fin": "end_turn",
+  "usd": 0.005553,
+  "tokens_entrada": 2457,
+  "tokens_salida": 205
+ },
+ "2999322e3d96a83113116def746e478015c5e834a5590abfa9ee2459d347d3db": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"71 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2003\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,5%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG de 31 mL/min este mes\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"no ha participado en ninguno\"}}",
+  "fin": "end_turn",
+  "usd": 0.005825,
+  "tokens_entrada": 2475,
+  "tokens_salida": 215
+ },
+ "fc7d9acc04fcd4c764836f387ef841ee5da57a728e3e8731ad07896ab23e22d8": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"59 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Dg DM2: 2010.\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,8\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 63\"},\"insulina\":{\"estado\":\"cumple\",\"cita\":\"NPH 14-0-8\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No en estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.005741,
+  "tokens_entrada": 2499,
+  "tokens_salida": 206
+ },
+ "8f5c582394e2db102b03cd7f9acee5b62c1df1c339b4c57927272877395d34c4": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"60 años\"},\"diagnostico\":{\"estado\":\"sin_info\",\"cita\":\"no sabe de qué tipo le dijeron\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"hemoglobina glicosilada 8,5%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 83\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina no ha usado\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.005933,
+  "tokens_entrada": 2462,
+  "tokens_salida": 223
+ },
+ "c90efdc4b3e35e2ef0e2a41c09b2b8dcb47e499d0903e928ebc75777b7fe2c30": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Cumplió 40 el miércoles pasado\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg junio 2023\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 8.3\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 108\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"insulina no\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Estudios clínicos: niega\"}}",
+  "fin": "end_turn",
+  "usd": 0.005873,
+  "tokens_entrada": 2477,
+  "tokens_salida": 217
+ },
+ "be90edfb62e8c7585dced51077376f753e36f76a5e9f99e95bfa1a4573da5473": {
+  "respuesta": "{\"edad\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg hace 11 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,7 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 60\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.005665,
+  "tokens_entrada": 2470,
+  "tokens_salida": 208
+ },
+ "4b2a913099cb3c47aac7d2279ecfabcd6ea73446142f8b2ef427838bd777cf15": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"45 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2017\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,1 % (26/11/2026)\"},\"embarazo\":{\"estado\":\"sin_info\",\"cita\":\"T de cobre instalada en 2021\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 96\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina: no usa.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ha participado en estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006157,
+  "tokens_entrada": 2473,
+  "tokens_salida": 232
+ },
+ "227a5d20b87e4506629c3faba3ec11a3041894fd4d9eeb268d7e9d4716005b52": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"53 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 9 años\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"la de control, tomada el 3 de diciembre, 10,8%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 94\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No quiere insulina, nunca ha usado\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está participando en otros estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.006041,
+  "tokens_entrada": 2454,
+  "tokens_salida": 230
+ },
+ "8941dcf4c7ad1322789a0be7e467f85755e15bef08677d70c36abf77c7de2d06": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"50 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg nov 2022\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,5%\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"menopausia a los 47\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 90\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No insulinorrequirente\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Otros estudios clínicos (-)\"}}",
+  "fin": "end_turn",
+  "usd": 0.009545,
+  "tokens_entrada": 2480,
+  "tokens_salida": 400
+ },
+ "b1b6fd887f8a37d4a533095f92569eb45d09e8198ce333052ff28f7ec8f020bb": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"56 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 de 8 años de evolución\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"glicosilada 8,0 por ciento\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"filtración 77\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"sin insulina\"},\"otro_estudio\":{\"estado\":\"cumple\",\"cita\":\"protocolo de osteoporosis de la clínica, donde va todos los meses\"}}",
+  "fin": "end_turn",
+  "usd": 0.010765,
+  "tokens_entrada": 2475,
+  "tokens_salida": 462
+ },
+ "cf50aa00f1e0f1f467504506b6b4b97a8939e75e6e067cadca3964eb847c4ac7": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"69 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabético tipo 2 desde el 2006\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c de 8,9%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 62\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina no ha requerido\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"se retiró en febrero de 2026\"}}",
+  "fin": "end_turn",
+  "usd": 0.009465,
+  "tokens_entrada": 2515,
+  "tokens_salida": 389
+ },
+ "271893ec38cf4012dc41338e65dd8dbfbd10d9121d2486b2f6cdee47f5d83fe8": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"46 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2017\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"nov/26 7,4%\"},\"embarazo\":{\"estado\":\"sin_info\",\"cita\":\"Usa implante anticonceptivo hace 2 años, reglas irregulares con el implante, no se pidió test\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 98\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Niega participar en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006397,
+  "tokens_entrada": 2453,
+  "tokens_salida": 248
+ },
+ "cbe265e0247f8765d8e8ff5e876d8046872ba0c919f0f2b8965ed7c94c8bfeb8": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Mujer de 63 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM tipo 2 dg. 2009\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Hb glicosilada 8,2%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"sin_info\",\"cita\":\"El laboratorio no informó VFG\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No se inyecta insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está ni ha estado en ensayos clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006269,
+  "tokens_entrada": 2481,
+  "tokens_salida": 236
+ },
+ "b8bbb5f3d78042d04f0006bb6b02aec44bd25dd09ce0431f41caa8ea483b73f3": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"58a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"dm2 x 16 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"hba1c 9,2 (10/11/26)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"vfg 64\"},\"insulina\":{\"estado\":\"cumple\",\"cita\":\"Toujeo 28 U al acostarse, la usa todos los dias desde 2024\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"no participa en otros estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005857,
+  "tokens_entrada": 2408,
+  "tokens_salida": 230
+ },
+ "1aa8bb481b102c765d13c036cc01e680e3f7a30c15cebf015f3cf2a740076cf1": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"cuarenta y tres años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"La diabetes mellitus tipo 2 se le diagnosticó hace 14 meses\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c de octubre de 2026 en 10,0 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"beta-hCG en sangre hoy: negativa\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 104 ml/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"insulina NPH que se suspendió al parto y no volvió a usar\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ha participado en estudios de investigación\"}}",
+  "fin": "end_turn",
+  "usd": 0.007393,
+  "tokens_entrada": 2507,
+  "tokens_salida": 287
+ },
+ "0249dcc7c9409e8812cb83416b0076b6ee73bc6d557c50e50c3202da1b19e185": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"F. Nac 03/04/1961\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Es diabético tipo 2 conocido desde 2012\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,5 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 71\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"él nunca la ha necesitado\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"terminó en 2023, desde entonces en ninguno\"}}",
+  "fin": "end_turn",
+  "usd": 0.012149,
+  "tokens_entrada": 2481,
+  "tokens_salida": 530
+ },
+ "96018bde359b2836d507b7a52a583e1b3c95a518b712d40ecffd4898e438647f": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"75 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM 2 desde los 50\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 8,4 % dic/2026\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"30 (dic). No alcanza etapa 4\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"él no usa\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"no aceptó, no está en ningún otro\"}}",
+  "fin": "end_turn",
+  "usd": 0.005997,
+  "tokens_entrada": 2473,
+  "tokens_salida": 224
+ },
+ "8255d2647fdbd5ab75ed04951a70a38be6839df3eeb5c0acac1bc90e99297bf1": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"55 años\"},\"diagnostico\":{\"estado\":\"sin_info\",\"cita\":\"dg el 2025 en operativo municipal (no trae carné ni recuerda el mes)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,0% (nov. 2026)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 89 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina: no\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Estudios clínicos: no\"}}",
+  "fin": "end_turn",
+  "usd": 0.006125,
+  "tokens_entrada": 2420,
+  "tokens_salida": 241
+ },
+ "56eaa365e885cf305fc244e0e57d1101667b8a85a5dfddb9d3d2f3c4dd0e63f9": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"Fecha nac.: 14-09-1950\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 de larga data (dg 2003)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,9 % nov 2026\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 52\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.009853,
+  "tokens_entrada": 2442,
+  "tokens_salida": 423
+ },
+ "d64da1f1b09a851cb428be51bff39f47220d9cc61f6c9bb6b8fda63d5bdf02ac": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"41 a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg 2019\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Hba1c 7,8%\"},\"embarazo\":{\"estado\":\"cumple\",\"cita\":\"embrión con LCF (+), 9+3 sem\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 112\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"hoy no usa\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en protocolos de estudio\"}}",
+  "fin": "end_turn",
+  "usd": 0.005905,
+  "tokens_entrada": 2455,
+  "tokens_salida": 223
+ },
+ "46d25ce3340809af541f2323516fc04c8a6c3d4f9e5e2c5cb279addfad347373": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"49 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"recién hace 8 meses cumplió criterios de diabetes tipo 2\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Hoy A1c 9,1%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 101\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No insulinizado\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.009565,
+  "tokens_entrada": 2440,
+  "tokens_salida": 409
+ },
+ "95542c980dfd6b2eebedcb9f8601859835beaf0d59e5ed434414de9ea4fce5b7": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"61 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (1998)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,0%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"en peritoneodiálisis automatizada nocturna desde feb 2025\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina desde que inició PD\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.005969,
+  "tokens_entrada": 2431,
+  "tokens_salida": 231
+ },
+ "5d21e5155b1c54b0066ae4645a2ff93191863c64d0f125d1aeebbe29b7819455": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Cumplió los 50 la semana pasada\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2: se la pesquisaron en el preoperatorio de esa cirugía\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Última A1C 8.7% (28.11.26)\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"Histerectomía total 2018\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"eGFR 83\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Lista de remedios al día: metformina 1000 mg bid, dapagliflozina 10 mg, valsartán 160, omeprazol sos\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Protocolos de investigación: ninguno, ni antes ni ahora\"}}",
+  "fin": "end_turn",
+  "usd": 0.015413,
+  "tokens_entrada": 2472,
+  "tokens_salida": 695
+ },
+ "8bff7d3b2128543854f4b22683fef1231912b15581359c784af69ebca4a75345": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"66 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 19 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,9% (nov-26)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 57\"},\"insulina\":{\"estado\":\"sin_info\",\"cita\":\"No logro aclarar si se está administrando la NPH o no\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Niega participación en investigaciones clínicas\"}}",
+  "fin": "end_turn",
+  "usd": 0.010533,
+  "tokens_entrada": 2447,
+  "tokens_salida": 456
+ },
+ "d94e4e7627e0d69adad580726f42df6afd95e8132ff166ea4dc90216e0af488f": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Él tiene 52 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"es diabético tipo dos desde el invierno de 2020\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"la de él, tomada la misma semana de noviembre de 2026, 8,1\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"filtrado estimado de 94\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"nunca se ha pinchado insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"jamás ha estado en un estudio\"}}",
+  "fin": "end_turn",
+  "usd": 0.006641,
+  "tokens_entrada": 2494,
+  "tokens_salida": 252
+ },
+ "afed692fb33e8e575751db5ecfa2f5f90633c3db2962a8c8ceb74e82d6c1199a": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Mujer, 45 a.\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"Se reetiqueta como LADA\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,8 % (2/12/26)\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"Test de embarazo en orina hoy (-)\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 110\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"aún sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006325,
+  "tokens_entrada": 2450,
+  "tokens_salida": 245
+ },
+ "c874e56d6134082d57551436ef0bff4118fb4a1195d46893e7fcc4d15747bcb9": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Señora de 56 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 de 11 años de evolución\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,3 % en noviembre\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 77 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no insulina\"},\"otro_estudio\":{\"estado\":\"cumple\",\"cita\":\"cierre del protocolo el 28 de agosto recién pasado\"}}",
+  "fin": "end_turn",
+  "usd": 0.009853,
+  "tokens_entrada": 2467,
+  "tokens_salida": 418
+ },
+ "8ba697b906feb67aabbd79ccd879c5ecf345864d489c06f189577994f18250fb": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"44 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg marzo 2018\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c de 8,5 % (nov/2026)\"},\"embarazo\":{\"estado\":\"sin_info\",\"cita\":\"Pido sub beta cuantitativa, resultado mañana\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 108\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Victoza 1,2 (no es insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Sin participación en otros estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.011273,
+  "tokens_entrada": 2457,
+  "tokens_salida": 491
+ },
+ "1dd5e49e1f79d904b096269b10b5fb6b7feb8c64d5fc600129901d5b0410fa94": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"40 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Dg de diabetes a los 33, catalogada tipo 2\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c: 9,7%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG >90\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina (-)\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"se retiró en febrero de 2026\"}}",
+  "fin": "end_turn",
+  "usd": 0.010857,
+  "tokens_entrada": 2463,
+  "tokens_salida": 469
+ },
+ "a9c0f165418c72a45b999dffac38ec5e8de27111759b225bd36405b2b054e64c": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Varón de 54 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg por médico particular en 2021\"},\"hba1c\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 86\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Nada de insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005641,
+  "tokens_entrada": 2479,
+  "tokens_salida": 205
+ },
+ "5b98b3c8339c6cce3cd34ab5ebe6e98da1de4007c28ff8286bce98c4d06eb1b6": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente de 59 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg 2014\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,7 % (25/11/26)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 61\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"insulina no\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"ya terminó y le dieron el alta del protocolo, pero no sabe decir cuándo fue\"}}",
+  "fin": "end_turn",
+  "usd": 0.006197,
+  "tokens_entrada": 2443,
+  "tokens_salida": 240
+ },
+ "7a0fd9d838d411cdcb2e5d9eaeb666cf1268e430af409f307fa4b8bc0187cdfa": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"sesenta y ocho años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"diabética tipo dos conocida desde el dos mil once\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"hemoglobina glicosilada ocho coma dos por ciento\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"velocidad de filtración sesenta y seis\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"preguntada por estudios clínicos dice que no a ninguno\"}}",
+  "fin": "end_turn",
+  "usd": 0.006585,
+  "tokens_entrada": 2465,
+  "tokens_salida": 255
+ },
+ "3f8d91c290363dab6d96dbed26ca20f95e449d1b0cb602ea51a2d130ac32132d": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"47 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Debut hiperglicémico en 2022\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 9,4 % (noviembre)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 92\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"se suspendió toda insulina al alta y no la ha retomado\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa ni ha participado en ensayos clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006313,
+  "tokens_entrada": 2477,
+  "tokens_salida": 239
+ },
+ "c042f1ea57bd1fb0d37e670f8bc94e82b7dbd752a6e9d55be7d9efaba8499b0f": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"nacido el 22/01/1987\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg 2022\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 8,9%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 116\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina nunca\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Estudios clínicos: no\"}}",
+  "fin": "end_turn",
+  "usd": 0.010033,
+  "tokens_entrada": 2457,
+  "tokens_salida": 429
+ },
+ "3cf102aac51167733aa230b6d83f100f7d89fd12d1ebf82a35340cf0f40c33c2": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"70 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes tipo 2 >25 años\"},\"hba1c\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"pasa a ERC etapa 4\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Queda con linagliptina 5, nifedipino 30, atorvastatina 40, AAS; es todo lo que toma.\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"\"}}",
+  "fin": "end_turn",
+  "usd": 0.006093,
+  "tokens_entrada": 2467,
+  "tokens_salida": 230
+ },
+ "6a931b07292a46913fc6188c9525724a301f84dd1ca7f84d550e7902a561ec27": {
+  "respuesta": "{\"edad\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 20 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,1% (nov 2026)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 49\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005581,
+  "tokens_entrada": 2439,
+  "tokens_salida": 210
+ },
+ "bd74919860ac6468a91e34d1525c299e5ec8fab65440e45690db3317b833a080": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"61 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM tipo 2 (2010)\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"la otra 10,1% (toma 03-12-2026)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 73\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no la usa\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Otros estudios clínicos: niega\"}}",
+  "fin": "end_turn",
+  "usd": 0.008409,
+  "tokens_entrada": 2446,
+  "tokens_salida": 350
+ },
+ "99ddb9897857324e57c0cc36a647454cdd817ee738c4e42efb80cc160bb6687c": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"47 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 6 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,9 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"beta-hCG de ayer (pedida por pabellón) negativa\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 97\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina: no ha requerido.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios.\"}}",
+  "fin": "end_turn",
+  "usd": 0.010957,
+  "tokens_entrada": 2498,
+  "tokens_salida": 467
+ },
+ "5967249b090408542b851dd63736a18d8694d3ea4b75aefb19a6fe7f048749b0": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Hombre 57 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"corresponde a diabetes pancreatopriva (tipo 3c)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,3% nov-2026\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 99\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"todavía sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006125,
+  "tokens_entrada": 2435,
+  "tokens_salida": 238
+ },
+ "189f14fbb7224cb7fcd3761cfa5694f41ada5e74981e4c35a5940993887cd26a": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"59 a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM 2 desde hace 8 a.\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"7,8 % (dic)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"69 ahora en dic\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina nunca ha recibido.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Participacion en otros estudios: no.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006029,
+  "tokens_entrada": 2501,
+  "tokens_salida": 220
+ },
+ "85df10f2d0e15a489272208e823b2a6bcec17ad470b05a7719940df213511148": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"62 años\"},\"diagnostico\":{\"estado\":\"sin_info\",\"cita\":\"no dice tipo en la interconsulta, pcte tampoco sabe\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 7,9 % (30-11-26)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 68\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"\"}}",
+  "fin": "end_turn",
+  "usd": 0.005653,
+  "tokens_entrada": 2427,
+  "tokens_salida": 216
+ },
+ "f52743114b88228f3dfb2b44205c990bc6cc9f4fd40517e0cc28bd50002383b9": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"70 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes tipo 2 >25 años\"},\"hba1c\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"pasa a ERC etapa 4\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Queda con linagliptina 5, nifedipino 30, atorvastatina 40, AAS; es todo lo que toma\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"\"}}",
+  "fin": "end_turn",
+  "usd": 0.006097,
+  "tokens_entrada": 2468,
+  "tokens_salida": 230
+ },
+ "b88f58dcdf876c612ec6f0f3903cda04635e059d3bd700b41bde08ba7904150e": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Él tiene 52 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"es diabético tipo dos desde el invierno de 2020\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"la de él, tomada la misma semana de noviembre de 2026, 8,1\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"filtrado estimado de 94\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Él en cambio nunca se ha pinchado insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"jamás ha estado en un estudio\"}}",
+  "fin": "end_turn",
+  "usd": 0.006745,
+  "tokens_entrada": 2490,
+  "tokens_salida": 258
+ },
+ "aa975cf9eb13f01a48dab29e5e2c8460690451603d4f311af7e3fe703e3199f8": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"Fecha nac.: 14-09-1950\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 de larga data (dg 2003)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,9 % nov 2026\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 52\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.010145,
+  "tokens_entrada": 2430,
+  "tokens_salida": 440
+ },
+ "1cc7219fde0cd1542c9657671d38d0062147c755c1fdc4800c2776afb56d00c4": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"nacido el 22/01/1987\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg 2022\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 8,9%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 116\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina nunca\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Estudios clínicos: no\"}}",
+  "fin": "end_turn",
+  "usd": 0.009637,
+  "tokens_entrada": 2438,
+  "tokens_salida": 413
+ },
+ "cb96d3e033a4b2c430c86bbec1ad4d7d37c022554b94704d0e7e1c927fbc21d9": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Pcte de 59 a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM 2 desde hace 8 a.\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"7,8 % (dic)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"69 ahora en dic\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina nunca ha recibido\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Participacion en otros estudios: no\"}}",
+  "fin": "end_turn",
+  "usd": 0.006101,
+  "tokens_entrada": 2489,
+  "tokens_salida": 226
+ },
+ "ac59f38fd539222b02179661e4cee01ad1a521aa23617aad25f80a2f7abf1750": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"la de la semana pasada llegó en 10,4 %\"}",
+  "fin": "end_turn",
+  "usd": 0.009081,
+  "tokens_entrada": 1741,
+  "tokens_salida": 38
+ },
+ "523120eba1774647bc6cd07019318443e62f8e75ca63a89af8784d162b42b86a": {
+  "respuesta": "{\"estado\":\"cumple\",\"cita\":\"la última visita y cierre fue el 28 de agosto de 2026\"}",
+  "fin": "end_turn",
+  "usd": 0.002583,
+  "tokens_entrada": 1735,
+  "tokens_salida": 40
+ },
+ "76e3d2e32a9c4617daa6ccf14c1d34fad6e99b101c30b70bf0e88dcb430f08c6": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"se repitió el 18 de noviembre y bajó a 7,2%\"}",
+  "fin": "end_turn",
+  "usd": 0.002499,
+  "tokens_entrada": 1699,
+  "tokens_salida": 43
+ },
+ "2b12862c3668f34df5f3f76e985a5583eecc74738f1ffcc36e9c4f213d8786ff": {
+  "respuesta": "{\"estado\":\"cumple\",\"cita\":\"protocolo de osteoporosis de la clínica, donde va todos los meses\"}",
+  "fin": "end_turn",
+  "usd": 0.005483,
+  "tokens_entrada": 1710,
+  "tokens_salida": 190
+ },
+ "ba03adcab1cc504fefb45b9fdc124cbf943cba5197c490d4b3b5e39756e43ade": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"Se reetiqueta como LADA\"}",
+  "fin": "end_turn",
+  "usd": 0.002207,
+  "tokens_entrada": 1681,
+  "tokens_salida": 32
+ },
+ "e3b4351bfb2051f7f2a244c32829f92b37869e04e224761588e8b049532d9bee": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"beta-hCG en sangre hoy: negativa\"}",
+  "fin": "end_turn",
+  "usd": 0.002643,
+  "tokens_entrada": 1765,
+  "tokens_salida": 37
+ },
+ "045cb5d0772bfbe8d70664dbc59773edcbbf7a2cd3c5a26ad2ac72539f2fb6de": {
+  "respuesta": "{\"estado\":\"cumple\",\"cita\":\"Toujeo 28 U al acostarse, la usa todos los dias desde 2024\"}",
+  "fin": "end_turn",
+  "usd": 0.002507,
+  "tokens_entrada": 1686,
+  "tokens_salida": 46
+ },
+ "c9bbccd9a08c16a51b6ba0d44c053d54b4fa2c7170f922a31e0385abc9f43bf6": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"él no usa\"}",
+  "fin": "end_turn",
+  "usd": 0.002059,
+  "tokens_entrada": 1684,
+  "tokens_salida": 24
+ },
+ "f092122ded418bf4e3b6998c2fc803b20deb087d887700a87ffd95361098c150": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"se suspendió toda insulina al alta y no la ha retomado\"}",
+  "fin": "end_turn",
+  "usd": 0.002499,
+  "tokens_entrada": 1709,
+  "tokens_salida": 41
+ },
+ "541e3c14c90401048bc3e353e2c6e2b69e8aad1a0dbfc1f7a9aac802fdf56eb7": {
+  "respuesta": "{\"estado\":\"cumple\",\"cita\":\"Tresiba 22 U al acostarse\"}",
+  "fin": "end_turn",
+  "usd": 0.002459,
+  "tokens_entrada": 1744,
+  "tokens_salida": 32
+ },
+ "ed2bc495e7f8d3cca451655c226a1a59fcc7557989202f02390398f37192bc7c": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"Insulina no.\"}",
+  "fin": "end_turn",
+  "usd": 0.002035,
+  "tokens_entrada": 1673,
+  "tokens_salida": 25
+ },
+ "42ee62528827aac8d5dc36295121848c8d9cfa7c7bd6124e352efa32b8b3c415": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"se corrige el diagnóstico, corresponde a LADA\"}",
+  "fin": "end_turn",
+  "usd": 0.002639,
+  "tokens_entrada": 1749,
+  "tokens_salida": 40
+ },
+ "504c0da5e6ae088f6bed41842ebf3b132683ea7da0712aa01ad058a45ded4792": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"jamás insulina\"}",
+  "fin": "end_turn",
+  "usd": 0.002171,
+  "tokens_entrada": 1702,
+  "tokens_salida": 26
+ },
+ "577de88a17cb6a19b186465b6a0f162899ca72c49bcdb8475a7a23ebd47ebdaa": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"Insulina no usa.\"}",
+  "fin": "end_turn",
+  "usd": 0.002171,
+  "tokens_entrada": 1697,
+  "tokens_salida": 27
+ },
+ "ef5f6a293282f742cff43a2c3a85fc3b167cee880ed6281ceb7882789158a068": {
+  "respuesta": "{\"estado\":\"cumple\",\"cita\":\"28 en el examen del 1/12/2026\"}",
+  "fin": "end_turn",
+  "usd": 0.002451,
+  "tokens_entrada": 1742,
+  "tokens_salida": 32
+ },
+ "6415114a10604a08dc9266d50cb9428cae00b4792e1ebae576d9a78a555abdb4": {
+  "respuesta": "{\"estado\":\"cumple\",\"cita\":\"Sigue yendo cada mes a la clínica donde le dan las cápsulas del ensayo para bajar el colesterol\"}",
+  "fin": "end_turn",
+  "usd": 0.002767,
+  "tokens_entrada": 1686,
+  "tokens_salida": 59
+ },
+ "2d1a8ff55a1b87add8b9e6568c7489795a2a383f96738088acf22e13023bb1fc": {
+  "respuesta": "{\"estado\":\"cumple\",\"cita\":\"Se retiró en septiembre de 2026 del protocolo de un anticuerpo para el asma\"}",
+  "fin": "end_turn",
+  "usd": 0.004903,
+  "tokens_entrada": 1700,
+  "tokens_salida": 163
+ },
+ "1ca3112198b4d966088c4a07e28e020cbf14766e91b4e552a9c4f4e6f5ac6ff2": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"Se le habló de insulina pero por ahora no quiere y no se inicia.\"}",
+  "fin": "end_turn",
+  "usd": 0.002547,
+  "tokens_entrada": 1701,
+  "tokens_salida": 45
+ },
+ "935d3ae50d18177fbd321291b0f1551256cfb98cbd5813b7a967414eaf6c6849": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"se suspendió y no la ha vuelto a usar\"}",
+  "fin": "end_turn",
+  "usd": 0.002523,
+  "tokens_entrada": 1735,
+  "tokens_salida": 37
+ },
+ "8e33d37674c593c85bbfa1bb8fa8c2101c29a92d5c1a33645b82e0aa02c2e0a3": {
+  "respuesta": "{\"estado\":\"cumple\",\"cita\":\"cursa 11+3 sem por eco precoz\"}",
+  "fin": "end_turn",
+  "usd": 0.002227,
+  "tokens_entrada": 1676,
+  "tokens_salida": 34
+ },
+ "08d9b70b074f8d76e2819b37118b13270bdd1e4089917fd1e8bbe132fd07021c": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"62 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2014\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"A1c 7,4 % (muestra del 30/11)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFGe 83\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Meds actuales: metformina XR 1 g c/12, Jardiance 10, levotiroxina 75, losartán 50 c/12\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"nunca ha estado en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.017332,
+  "tokens_entrada": 2467,
+  "tokens_salida": 263
+ },
+ "0203c8e11fb7d2d74ec6ebca20d1ba5e1a7fcb1665179804ab42397d1522379a": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"40 a recién cumplidos\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 pesquisada hace 13 meses\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c de noviembre 10,0%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"última VFG 30 ml/min/1,73\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca ha usado insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Ensayos clínicos: niega\"}}",
+  "fin": "end_turn",
+  "usd": 0.006325,
+  "tokens_entrada": 2465,
+  "tokens_salida": 242
+ },
+ "1d69004506ac42634eef6ee8bb652148e2ee634b7f62c3ad3cf4b0d61fd82d10": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"41a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg 2021\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Hb glicosilada 7,9 (nov)\"},\"embarazo\":{\"estado\":\"cumple\",\"cita\":\"saco único intrauterino, embrión c/ LCF (+)\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 104\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Hoy no usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.006065,
+  "tokens_entrada": 2435,
+  "tokens_salida": 235
+ },
+ "8e9dd3081f0a5fa54bc7f6b5c5c9e8d7d911ef0bb6af8cb3ed85e342260619f8": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Mujer de 57 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes conocida desde 2017\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,7 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"Filtración glomerular estimada 81\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca ha requerido insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"refiere no estar ni haber estado en estudios de investigación\"}}",
+  "fin": "end_turn",
+  "usd": 0.006545,
+  "tokens_entrada": 2525,
+  "tokens_salida": 241
+ },
+ "41f1477becdd410ef637fbb7f13d111df2eb7df641235f9bff423ec1f30339cf": {
+  "respuesta": "{\"estado\":\"cumple\",\"cita\":\"saco único intrauterino, embrión c/ LCF (+)\"}",
+  "fin": "end_turn",
+  "usd": 0.002187,
+  "tokens_entrada": 1641,
+  "tokens_salida": 39
+ },
+ "26a0f362f9993c6efb0990f7fa36493b76e7c40c64cde0a2fbe976df4c75373e": {
+  "respuesta": "{\"edad\":{\"estado\":\"sin_info\",\"cita\":\"paciente de 77 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 de larga data (dg. 2005)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,9 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 61\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No se inyecta insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en protocolos de investigación.\"}}",
+  "fin": "end_turn",
+  "usd": 0.013613,
+  "tokens_entrada": 2472,
+  "tokens_salida": 605
+ },
+ "5631da1ea4eb1ef277b4033243fc817b2ec6db640148e6fad5f5e8727d76f2fc": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Usuaria de 66 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde hace unos 12 años\"},\"hba1c\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 70\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no se coloca insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ha participado en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.005853,
+  "tokens_entrada": 2492,
+  "tokens_salida": 213
+ },
+ "8354a1fbb8d14dd4f9608d89830d12211d9bad5a3f69d9f9a8dffdb7b1fd861d": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"FN 28/12/1986\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg a los 34 a\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,8 (02.12)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 98\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Nada de insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en ningún estudio clínico.\"}}",
+  "fin": "end_turn",
+  "usd": 0.010549,
+  "tokens_entrada": 2441,
+  "tokens_salida": 458
+ },
+ "193b1ea937f6e9c549631ed93db65ff130279467bc31ccf69d8684eca7cd5551": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Pac 44 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 conocida del 2016\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,1 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"Subunidad beta en sangre de hoy: negativa\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 110\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"se suspendio en el puerperio, no ha vuelto a usar\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No esta en ningun estudio clinico\"}}",
+  "fin": "end_turn",
+  "usd": 0.006613,
+  "tokens_entrada": 2487,
+  "tokens_salida": 252
+ },
+ "f0488509c68cfb81153fca421383f228d0fa576db4bbd8eca3c70352b7d854eb": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"51 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 6 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"hemoglobina glicosilada 8,2\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 92\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Glafornil XR 1000 dos al día, Forxiga 10 y atorvastatina 40. Nada más.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca ha participado en investigaciones.\"}}",
+  "fin": "end_turn",
+  "usd": 0.011817,
+  "tokens_entrada": 2518,
+  "tokens_salida": 506
+ },
+ "2a5ce88e681cb38f4f3f03bc76664cc543f8d2941b4aa5e88cb683216d9a823e": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Varón 64 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (2011)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,3%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 79\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"cumple\",\"cita\":\"lo completó, con última visita el 21 de agosto\"}}",
+  "fin": "end_turn",
+  "usd": 0.010133,
+  "tokens_entrada": 2447,
+  "tokens_salida": 436
+ },
+ "9c15fffe430e06cfaa4010d239f77153f4abe1b91a9c5d5c90acbe298a3e4ae9": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"Subunidad beta en sangre de hoy: negativa\"}",
+  "fin": "end_turn",
+  "usd": 0.002627,
+  "tokens_entrada": 1751,
+  "tokens_salida": 39
+ },
+ "a658ab5eb563a4606b366d2206dbf8031afae1c09b56dc64a975cbe5e27bf79d": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"70 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 2009\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,0\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"sin_info\",\"cita\":\"Lab no informó VFG, se reclama.\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ha entrado a estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.005613,
+  "tokens_entrada": 2437,
+  "tokens_salida": 212
+ },
+ "996322085a61a6da5a2e775b6bbbf9be0b133cef5053335c6e3718af1bd05412": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"59 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Diabetes mellitus tipo 2 de 11 años de evolución\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,9 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 74 mL/min\"},\"insulina\":{\"estado\":\"cumple\",\"cita\":\"Continúa con Soliqua 22 unidades cada mañana\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"\"}}",
+  "fin": "end_turn",
+  "usd": 0.006105,
+  "tokens_entrada": 2465,
+  "tokens_salida": 231
+ },
+ "85308e440250360316539a4f5c594bf9da02bd3a7a99cbb7099b8063f1ab08f9": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"47 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"Hace 8 meses PTGO 2 h 243 y A1c 9,9 -> se hace el dg de DM2\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Hoy A1c 8,1\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 101\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Niega participación en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.010221,
+  "tokens_entrada": 2429,
+  "tokens_salida": 444
+ },
+ "13dcb759fdd52dfc0a40ec42cc55c6c78907216f6b52195fce81c71c496c992a": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"68 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2010\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"la HbA1c del 01/12 es 9,6 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 64\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos, según hija tampoco antes\"}}",
+  "fin": "end_turn",
+  "usd": 0.013097,
+  "tokens_entrada": 2488,
+  "tokens_salida": 576
+ },
+ "505b79cae57621001a0f3c85440dadbcc896d278bb5e58cd1083a738ceadead5": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"71 a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 de más de 20 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Hb glicosilada 8,0%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"se conecta L-M-V por FAV izquierda\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina no usa\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios.\"}}",
+  "fin": "end_turn",
+  "usd": 0.010033,
+  "tokens_entrada": 2477,
+  "tokens_salida": 425
+ },
+ "9b344481cb24954baf95301d92d7af59a5aab324d078597ee374d5ae315192a6": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Hombre 63 a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg 2008\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 9,0 % (3/12)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 55\"},\"insulina\":{\"estado\":\"sin_info\",\"cita\":\"asegura que la insulina la dejó hace dos meses por cuenta propia\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.012645,
+  "tokens_entrada": 2475,
+  "tokens_salida": 556
+ },
+ "863e18705dd80d266a6855f8bf193edfe2ce9e9a8635f447cb426695567e4a2c": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Edad 48 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (2018)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Glicada 8,4 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"histerectomía total\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 58 en control del 18/11\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Remedios que toma hoy: linagliptina 5 mg, gliclazida MR 60 mg, atorvastatina 20 mg\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"no lo firmó y no participó; tampoco ha estado en otros\"}}",
+  "fin": "end_turn",
+  "usd": 0.007077,
+  "tokens_entrada": 2483,
+  "tokens_salida": 276
+ },
+ "3083397db29868abe3e0e1457c6baf033ffabbc89c1d6acef94aa76d97dfaea4": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"45 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"Dg actualizado: LADA\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,8 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"sin_info\",\"cita\":\"Creatinina 0,9\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no usa insulina a la fecha\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.010485,
+  "tokens_entrada": 2465,
+  "tokens_salida": 450
+ },
+ "5c73335bfbce2e9b85c30f774c58c939a24e61f5079ac718ee1e3ccf3049451e": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Hombre de 58 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"diabetes tipo 2 hace 9 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,8 % del 20/11\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 66\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"La Lantus se suspendió al alta\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"se retiró en marzo de este año\"}}",
+  "fin": "end_turn",
+  "usd": 0.010833,
+  "tokens_entrada": 2487,
+  "tokens_salida": 463
+ },
+ "7e59b27f6d8028ee28106cad3cb91c3dbd7d3a8c0750d2445fbc434d5e5a0099": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"55 a.\"},\"diagnostico\":{\"estado\":\"sin_info\",\"cita\":\"DM2 (dg. 2025)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1C 8,4 % nov/26\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 88\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"\"}}",
+  "fin": "end_turn",
+  "usd": 0.009725,
+  "tokens_entrada": 2440,
+  "tokens_salida": 417
+ },
+ "8eb2e2795de13d24918cbb8c594c4d7180428e089d3ea32c475ef2b20f2585dc": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"Dg actualizado: LADA\"}",
+  "fin": "end_turn",
+  "usd": 0.002287,
+  "tokens_entrada": 1706,
+  "tokens_salida": 31
+ },
+ "fb1b2c62944d74b7ca02003823828835869734608108544aa615a462ff285fd6": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"a sus setenta y seis años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Es diabética tipo 2 desde los 61\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"La última hemoglobina glicosilada, de noviembre, fue de 8,0 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"la velocidad de filtración glomerular es de 59\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"no participa ni ha participado en ensayos clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006765,
+  "tokens_entrada": 2480,
+  "tokens_salida": 261
+ },
+ "72b0ef78de5786e56830afe7b64e3cb532a8ad6ad23a874b2784133efa51697b": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"60 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 2012\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 9,3%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 77\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Él no se pone insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"ni ha estado en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005625,
+  "tokens_entrada": 2480,
+  "tokens_salida": 204
+ },
+ "c0d71d952916208fc70fddfd5615feb51d66395223b1a7a6fd902477d3bf8081": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"52a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 x 7 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 9,8 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 86\"},\"insulina\":{\"estado\":\"sin_info\",\"cita\":\"se evaluará iniciar insulina en próximo control si no mejora\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"participó en un ensayo clínico de un parche para el dolor lumbar, ya terminado; no sabe precisar cuándo\"}}",
+  "fin": "end_turn",
+  "usd": 0.006361,
+  "tokens_entrada": 2434,
+  "tokens_salida": 250
+ },
+ "6d5152cbf9b19cc16564a7b646b770441a163a4374826fd608cd7383b92d9f91": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Mujer 43 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg marzo 2020\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,6 %\"},\"embarazo\":{\"estado\":\"sin_info\",\"cita\":\"lleva 3 semanas de atraso\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 96\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006009,
+  "tokens_entrada": 2451,
+  "tokens_salida": 229
+ },
+ "52ab0c404cf7b9b4d0bec85c54fc76ab02872d71d5bc2496c21038e6c7648982": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"fem 54 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 8 a\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"3/12 10,1\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 90 en las tres tomas\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no la usa\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.009193,
+  "tokens_entrada": 2457,
+  "tokens_salida": 387
+ },
+ "699a9f0cb3d43ac686eba15d7427aca56d29e7b8c96d920922f1b38f1c096d16": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"f. nac. 03-12-1951\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 > 20 a de evol\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,5 % (07/12)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"ERC etapa 3a (VFG 47)\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"ella no ha usado nunca\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"terminó el 2 de junio de este año y no ha entrado a otro\"}}",
+  "fin": "end_turn",
+  "usd": 0.012233,
+  "tokens_entrada": 2472,
+  "tokens_salida": 536
+ },
+ "d7a70e6a80c30f87782767c705d2142e52165067e2321e53ab050692d6ca0c5d": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"66 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (2013)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,5 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 72\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"sin insulina\"},\"otro_estudio\":{\"estado\":\"cumple\",\"cita\":\"pasó por su visita 4 con el equipo de investigación\"}}",
+  "fin": "end_turn",
+  "usd": 0.005697,
+  "tokens_entrada": 2458,
+  "tokens_salida": 212
+ },
+ "6f1646a5761891864c2b47c4a1aa917898c1cf22e9bda4987c8fdfd07660f7c6": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"73 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (2004)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,7 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"VFG (CKD-EPI) 29\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina.\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"\"}}",
+  "fin": "end_turn",
+  "usd": 0.005397,
+  "tokens_entrada": 2438,
+  "tokens_salida": 201
+ },
+ "2cb4801daddc2d348f015f9f7cd4dd02d02828d99e8cc537ef1387653e7ac16a": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"pcte 50 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"diabetica tipo 2 dg en agosto 2024\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"hba1c 8,1 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"menopausia hace 3 años\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"vfg >60\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"¿insulina? 'no doctor, nunca'\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"estudios de investigacion: nunca\"}}",
+  "fin": "end_turn",
+  "usd": 0.011641,
+  "tokens_entrada": 2459,
+  "tokens_salida": 509
+ },
+ "a4ec48821f3033fa9272ff8b521cdb59c2f5aa9c2efe4170c3b1ba2c1f9ab37a": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"46 años\"},\"diagnostico\":{\"estado\":\"sin_info\",\"cita\":\"a veces como 'DM1' y a veces como 'DM2'\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c actual 8,0 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 107\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.010953,
+  "tokens_entrada": 2482,
+  "tokens_salida": 470
+ },
+ "a003f7fac550382acfe13eab5949dac405fcf4f92b2769c264998c6ef7173443": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"a sus setenta y seis años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Es diabética tipo 2 desde los 61\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"La última hemoglobina glicosilada, de noviembre, fue de 8,0 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"la velocidad de filtración glomerular es de 59\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"no participa ni ha participado en ensayos clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006717,
+  "tokens_entrada": 2468,
+  "tokens_salida": 261
+ },
+ "ba23a6322f916a75a9c800d877936900f7ddea67751e4f83e0dc8070f1f35727": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"f. nac. 03-12-1951\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 > 20 a de evol\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,5 % (07/12)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"ERC etapa 3a (VFG 47)\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"ella no ha usado nunca\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"terminó el 2 de junio de este año y no ha entrado a otro\"}}",
+  "fin": "end_turn",
+  "usd": 0.011961,
+  "tokens_entrada": 2469,
+  "tokens_salida": 523
+ },
+ "49cd7e509514202910dde2c6dce6eedc8481fc847a8a65d0e8b6b624b1f8913e": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"60 años\"},\"diagnostico\":{\"estado\":\"sin_info\",\"cita\":\"no sabe de qué tipo le dijeron\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"hemoglobina glicosilada 8,5%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 83\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina no ha usado\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.016528,
+  "tokens_entrada": 2466,
+  "tokens_salida": 223
+ },
+ "162fb77ad20694048e644bf9faca87307008cb849a6843d63d38eb89b87b9a95": {
+  "respuesta": "{\"edad\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg hace 11 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,7 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 60\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.01626,
+  "tokens_entrada": 2474,
+  "tokens_salida": 208
+ },
+ "04080b96e0536942763df1b1eb0e6df8029cfff1abf23b30f98f4cd76b1b201d": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente de 59 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg 2014\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,7 % (25/11/26)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 61\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"insulina no\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"ya terminó y le dieron el alta del protocolo, pero no sabe decir cuándo fue\"}}",
+  "fin": "end_turn",
+  "usd": 0.006209,
+  "tokens_entrada": 2446,
+  "tokens_salida": 240
+ },
+ "e788cbd6a2a630b739f09c3e280c2c50b8c2e9d5d7cf59a36e71db9e1c9e4925": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Él tiene 52 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"es diabético tipo dos desde el invierno de 2020\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"la de él, tomada la misma semana de noviembre de 2026, 8,1\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"filtrado estimado de 94\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Él en cambio nunca se ha pinchado insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"jamás ha estado en un estudio\"}}",
+  "fin": "end_turn",
+  "usd": 0.006757,
+  "tokens_entrada": 2493,
+  "tokens_salida": 258
+ },
+ "b75619aba9bf23e49de88ff72d51ffcd093a44edae16c531f539c291c3eb6fd1": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"40 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Dg de diabetes a los 33, catalogada tipo 2\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c: 9,7%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG >90\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina (-)\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"se retiró en febrero de 2026\"}}",
+  "fin": "end_turn",
+  "usd": 0.010149,
+  "tokens_entrada": 2461,
+  "tokens_salida": 434
+ },
+ "d8fbd8482c55d5be03e9984061604e1306479f4947d9c145a83c0008845ad437": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"47 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 6 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,9 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"beta-hCG de ayer (pedida por pabellón) negativa\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 97\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina: no ha requerido.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006337,
+  "tokens_entrada": 2498,
+  "tokens_salida": 236
+ },
+ "4ca06c9be87cd0c9625a9b0296d8ea5398f0b063c68df92191f31aca0dad5da1": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"fem 54 a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 8 a\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"3/12 10,1\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 90 en las tres tomas\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no la usa\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005725,
+  "tokens_entrada": 2455,
+  "tokens_salida": 214
+ },
+ "afb9ca9708cc7941d2bdc95616f85c349b34fd7f049cfd0fa4cd18f634de2731": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"51 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 6 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"hemoglobina glicosilada 8,2\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 92\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Ozempic 0,5 mg semanal, Glafornil XR 1000 dos al día, Forxiga 10 y atorvastatina 40. Nada más.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca ha participado en investigaciones.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006965,
+  "tokens_entrada": 2515,
+  "tokens_salida": 264
+ },
+ "3b8549a871db26bb351bb9d662a712bc6e8c9685c6becda93e6fafd6bd36e1ac": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Él tiene 52 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"es diabético tipo dos desde el invierno de 2020\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"la de él, tomada la misma semana de noviembre de 2026, 8,1\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"filtrado estimado de 94\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Él en cambio nunca se ha pinchado insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"jamás ha estado en un estudio\"}}",
+  "fin": "end_turn",
+  "usd": 0.006725,
+  "tokens_entrada": 2485,
+  "tokens_salida": 258
+ },
+ "f4065bdb2fa42e5b0189f6bcb6d833aa5fbb50faf9eb07067afc7334fdd5f7da": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"FN 28/12/1986\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg a los 34 a\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,8 (02.12)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 98\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Nada de insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en ningún estudio clínico.\"}}",
+  "fin": "end_turn",
+  "usd": 0.010165,
+  "tokens_entrada": 2440,
+  "tokens_salida": 439
+ },
+ "010ad7b1f5adf25dd17245684b59947fe03945751ccd5f2bf68de4a0d63cceda": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Hombre, 60 años.\"},\"diagnostico\":{\"estado\":\"sin_info\",\"cita\":\"no sabe de qué tipo le dijeron\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"hemoglobina glicosilada 8,5%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 83\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Insulina no ha usado.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.006069,
+  "tokens_entrada": 2466,
+  "tokens_salida": 229
+ },
+ "eb2bb1e0cfe21251689bd4e53845e6e3736950f134e7cacf3616ad4e6b1c3a24": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente de 59 años.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg 2014\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,7 % (25/11/26)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 61\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"insulina no\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"ya terminó y le dieron el alta del protocolo, pero no sabe decir cuándo fue\"}}",
+  "fin": "end_turn",
+  "usd": 0.006209,
+  "tokens_entrada": 2446,
+  "tokens_salida": 240
+ },
+ "42edaee65f27d297ccba08194d926f3d1eceedff245663942aadde6280622296": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"41 a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg 2019\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Hba1c 7,8%\"},\"embarazo\":{\"estado\":\"cumple\",\"cita\":\"embrión con LCF (+), 9+3 sem\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 112\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"hoy no usa\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en protocolos de estudio\"}}",
+  "fin": "end_turn",
+  "usd": 0.005869,
+  "tokens_entrada": 2446,
+  "tokens_salida": 223
+ },
+ "27ea03bc51c1adf6855c3b5a41a5297b15adf33824ee9c850e098c0d5f1d3011": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"60 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 2012\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"A1c 9,3%\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 77\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Él no se pone insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"ni ha estado en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005593,
+  "tokens_entrada": 2472,
+  "tokens_salida": 204
+ },
+ "7912e3af35e660953b9a4371ddeb3da9faaa0c3d891de58b4f684e4e2661b2c1": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"55 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"diabetes secundaria a pancreatitis crónica\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,6 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 79\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.01614,
+  "tokens_entrada": 2414,
+  "tokens_salida": 214
+ },
+ "24b98cc93d8ccac845e96d57cef04d2a6df1ef7b4a7a123fe2a106a45ca7570e": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"66 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dx 2018\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,7 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 68\"},\"insulina\":{\"estado\":\"sin_info\",\"cita\":\"No queda claro si la retira o la usa\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Sin participación en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005453,
+  "tokens_entrada": 2397,
+  "tokens_salida": 212
+ },
+ "6601dbd40b4e0b4874f42a09ee4b570397fd21d2359b24307397964ad42decff": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente masculino de sesenta años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"diagnosticado de diabetes mellitus tipo 2 hace ocho meses\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c de 9,4 por ciento\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 70\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Sin participación en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006185,
+  "tokens_entrada": 2415,
+  "tokens_salida": 245
+ },
+ "a8d3a2c0431044f6d8f6aede903d65b309c8125124320148a2169d9aaf66d46f": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"58 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (dx 2017)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,3 % del 25/11\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 82\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no usa insulina\"},\"otro_estudio\":{\"estado\":\"cumple\",\"cita\":\"desde septiembre está enrolado en un ensayo clínico\"}}",
+  "fin": "end_turn",
+  "usd": 0.005917,
+  "tokens_entrada": 2463,
+  "tokens_salida": 222
+ },
+ "53ea8ae7adc6d273a36eba24884673c97d82916663d6852dfdaf8dfbf5180962": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"45 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2020\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,9 %\"},\"embarazo\":{\"estado\":\"sin_info\",\"cita\":\"Usa implante anticonceptivo subdérmico (Implanon) colocado en 2024. No se consigna test de embarazo ni FUR.\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 88\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Niega estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.006205,
+  "tokens_entrada": 2395,
+  "tokens_salida": 250
+ },
+ "9b4ba5db40930d4203721be484fc97c3b34f5518c60703ef7c8641af6e92e918": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"41 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde marzo 2023\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 10,0 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 88\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005497,
+  "tokens_entrada": 2443,
+  "tokens_salida": 205
+ },
+ "ff1f76151ed261ddebb83dc845b619a64e576a56abcd91204f19bd63ed2f5552": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente de 41 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2021\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,2 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"test rápido de embarazo en orina: NEGATIVO\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 109\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"no insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"no está en ningún estudio\"}}",
+  "fin": "end_turn",
+  "usd": 0.005825,
+  "tokens_entrada": 2395,
+  "tokens_salida": 231
+ },
+ "edc18fc6adc99e859c80859fdcc769818a74c6b0116a1f3294323921c6fd26a5": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"44 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"Debutó con diabetes tipo 2 a los 41 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,8 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"Histerectomía total\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 97\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No ha participado en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.005861,
+  "tokens_entrada": 2419,
+  "tokens_salida": 228
+ },
+ "6deb80e1530915a7839d6d3fefb15af485ed84ffe9957dd1fafc0f93f7247092": {
+  "respuesta": "{\"edad\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg en 2012\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,4 % (octubre)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 55\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005429,
+  "tokens_entrada": 2421,
+  "tokens_salida": 206
+ },
+ "a620a77e99fcd27cabc7a41c5b38c8057c2398ff79990e75cc9907eacd8a7bcd": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"66 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 conocida desde 2016\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,9 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 77 mL/min\"},\"insulina\":{\"estado\":\"cumple\",\"cita\":\"Lantus 18 UI en la noche\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa de estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005881,
+  "tokens_entrada": 2479,
+  "tokens_salida": 217
+ },
+ "8fef28bdbcc6b1964aa206b3ff5b5ae148341dc00ae8ecef56c95f3bf7e9c693": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"62 años\"},\"diagnostico\":{\"estado\":\"sin_info\",\"cita\":\"No consta en la ficha el tipo de diabetes ni la fecha de diagnóstico\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Último HbA1c 8,8 % (octubre 2026)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 64 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Niega estar en estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.006473,
+  "tokens_entrada": 2477,
+  "tokens_salida": 247
+ },
+ "7852fc47c8be5d4b49541a7964ff299f8c0c581925a9764227496c844b24c32e": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"56 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2016\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,6 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 80\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"sin insulina\"},\"otro_estudio\":{\"estado\":\"cumple\",\"cita\":\"se retiró voluntariamente en octubre de 2026\"}}",
+  "fin": "end_turn",
+  "usd": 0.008409,
+  "tokens_entrada": 2381,
+  "tokens_salida": 363
+ },
+ "0c2b2c216133ba75b14177d3f008618e992f0b5c1fb0765b60197d14276158f1": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"64a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg 2020\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"HbA1c 6,9 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"sin_info\",\"cita\":\"\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"sin insulina\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"\"}}",
+  "fin": "end_turn",
+  "usd": 0.004981,
+  "tokens_entrada": 2399,
+  "tokens_salida": 188
+ },
+ "f0d68f3abba84ac693008541191eee19338469e6aebc4f9029bf39b0cefc62db": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"47 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (dg 2020)\"},\"hba1c\":{\"estado\":\"no_cumple\",\"cita\":\"HbA1c 10,1 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 92\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina por ahora\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005357,
+  "tokens_entrada": 2388,
+  "tokens_salida": 209
+ },
+ "56242c5d88df731d1611810bb97976176099b8edd308c7c2e7d102b414677ebd": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Mujer de 69 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 diagnosticada en 2019\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,5 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 74 mL/min\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Medicamentos actuales: metformina, linagliptina, rosuvastatina 10 mg, losartán\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Niega participar en otros estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.006449,
+  "tokens_entrada": 2436,
+  "tokens_salida": 254
+ },
+ "7d1d8464d443117950b90a5b583a239b01c6161930415cb5dfa844673e620496": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"nacido el 14-12-1951\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2015\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,1 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 61\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en ningún estudio ni lo ha estado\"}}",
+  "fin": "end_turn",
+  "usd": 0.010185,
+  "tokens_entrada": 2415,
+  "tokens_salida": 445
+ },
+ "5be3044df98ab3b36f86f7275238db991701502f6473eee41b03c08d69b0481e": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"71 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 11 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,5 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"IRC etapa 4\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Sin otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.005613,
+  "tokens_entrada": 2442,
+  "tokens_salida": 211
+ },
+ "c8be9900aceff89f880c33afef4c01c9a1628bb398d98bdef54cd6e3544e6e85": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"68 a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dx 2019\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,2 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"sin_info\",\"cita\":\"creatinina 1,6 mg/dL. No hay VFG calculada ni otros datos de función renal\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Dice que no está en estudios.\"}}",
+  "fin": "end_turn",
+  "usd": 0.005993,
+  "tokens_entrada": 2417,
+  "tokens_salida": 235
+ },
+ "c7b66fbbc1733dd8ec44350c7e1c0d0343e031fb5ad9377c0cde8a58973f74fd": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"50 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 diagnosticada en 2019\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,7 %\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"menopausia desde los 47\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 93\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en otros estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.005665,
+  "tokens_entrada": 2385,
+  "tokens_salida": 225
+ },
+ "9cfb090aef315a389ef2671462c65029ef596d478952d2edd7b78b23444a1618": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"73 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 10 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"último resultado 8,1 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 52\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005245,
+  "tokens_entrada": 2390,
+  "tokens_salida": 203
+ },
+ "de9147f9c9809f84e740cda54da1fbd3cde656c1bf493bce068568e12866e522": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"sesenta y tres años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"diabetes tipo 2, la que se diagnosticó hace tres años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"hemoglobina glicosilada de 9,9 por ciento\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG estimada 58 mililitros por minuto\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Nunca ha usado insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Niega participar en otros estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.006733,
+  "tokens_entrada": 2502,
+  "tokens_salida": 255
+ },
+ "fa52c17fd1f799dbc83c50f5760b017b2ab11df93eaa6d9afb5cb338a7dd705f": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"52a.\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg 2020\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Hoy: HbA1c 7,9 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 84\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"sin insulina desde junio\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"terminó en abril 2026\"}}",
+  "fin": "end_turn",
+  "usd": 0.011133,
+  "tokens_entrada": 2482,
+  "tokens_salida": 479
+ },
+ "69e4781efab6af337128434cb4b25375900e16a699fe5239607fbad8dbbf0408": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente mujer de 60 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 hace 9 años\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"repetida hoy: 8,9 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 71\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Participó en un estudio clínico que terminó hace 9 meses\"}}",
+  "fin": "end_turn",
+  "usd": 0.005845,
+  "tokens_entrada": 2400,
+  "tokens_salida": 231
+ },
+ "8943fb2ed8ab2a36b469c385aae07227019917e85f09a0b3ed46c9f8744622e3": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"47 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg 2021\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,2 % (nov)\"},\"embarazo\":{\"estado\":\"cumple\",\"cita\":\"test de embarazo en orina POSITIVO hoy\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 95\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"s/ insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No está en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.009673,
+  "tokens_entrada": 2422,
+  "tokens_salida": 418
+ },
+ "e7f463abfa909223f4898284519c0d364868586b65b69fadec06d1b57391d9d8": {
+  "respuesta": "{\"edad\":{\"estado\":\"no_cumple\",\"cita\":\"fecha nac. 18/12/1986\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 diagnosticada en 2022\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,0 % (ayer)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 101\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Sin estudios clínicos\"}}",
+  "fin": "end_turn",
+  "usd": 0.010469,
+  "tokens_entrada": 2441,
+  "tokens_salida": 454
+ },
+ "d46845fb3b2c3429264a350035709f0a7313926d41017305dac4e75a6c36b5a9": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"52 años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"diabetes autoinmune del adulto (LADA, anti-GAD positivo)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,4 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 90\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005745,
+  "tokens_entrada": 2410,
+  "tokens_salida": 224
+ },
+ "cca64a31fa27e0c2f0d109466185b363a0376a63c0efbbe8a802329d02240c90": {
+  "respuesta": "{\"estado\":\"cumple\",\"cita\":\"test de embarazo en orina POSITIVO hoy\"}",
+  "fin": "end_turn",
+  "usd": 0.008577,
+  "tokens_entrada": 1625,
+  "tokens_salida": 36
+ },
+ "08e7ac1e3f2a17a09bcbfde24b2edee21b83558125a316e1c7c26b3055b8bb95": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"diabetes autoinmune del adulto (LADA, anti-GAD positivo)\"}",
+  "fin": "end_turn",
+  "usd": 0.002495,
+  "tokens_entrada": 1673,
+  "tokens_salida": 48
+ },
+ "72ab9b4f11188b5c401fe93e96f22eaa5d20710d98e6c596363bf9c5d5d83473": {
+  "respuesta": "{\"estado\":\"no_cumple\",\"cita\":\"s/ insulina\"}",
+  "fin": "end_turn",
+  "usd": 0.001907,
+  "tokens_entrada": 1636,
+  "tokens_salida": 26
+ },
+ "d09166260c58f863bc46ac55077c0f2be5a712951a89647e9f4380c388a6fde6": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"59 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2013\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,8 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"cumple\",\"cita\":\"en hemodiálisis trisemanal desde marzo\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"sin insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005565,
+  "tokens_entrada": 2415,
+  "tokens_salida": 214
+ },
+ "cc4f6124c985a1543e907b2f07dd250f4d3ea3d741b40fc88fb493f7e48da2e7": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"61 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 desde 2018\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 9,3 % (oct)\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 66\"},\"insulina\":{\"estado\":\"sin_info\",\"cita\":\"se evaluará iniciar insulina glargina en el próximo control si no mejora\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"nunca ha participado en ningún estudio\"}}",
+  "fin": "end_turn",
+  "usd": 0.010665,
+  "tokens_entrada": 2425,
+  "tokens_salida": 467
+ },
+ "223228e1c4b2381c0d4d8e3e0d71b3045c16a81c03efcee3ab5a0bfb3ef605fd": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Mujer 57 años\"},\"diagnostico\":{\"estado\":\"sin_info\",\"cita\":\"DM2 dg dic 2025\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 8,3 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 83\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"No usa insulina\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"No participa en estudios\"}}",
+  "fin": "end_turn",
+  "usd": 0.005529,
+  "tokens_entrada": 2416,
+  "tokens_salida": 212
+ },
+ "e85739ef9524d85ea707a1e9cacbac019f5d337b869b1530b82278c84291a192": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"64a\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 dg 2014\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c 7,9 %\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 66\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina\"},\"otro_estudio\":{\"estado\":\"sin_info\",\"cita\":\"alguna vez le hicieron unos exámenes para un estudio en la universidad, pero no recuerda cuándo ni si terminó\"}}",
+  "fin": "end_turn",
+  "usd": 0.005925,
+  "tokens_entrada": 2380,
+  "tokens_salida": 239
+ },
+ "3ffe403f273d9bd083827c444f14cf1fb3cdb98cd92755ba407c8dd6909b506b": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Edad 48 años\"},\"diagnostico\":{\"estado\":\"cumple\",\"cita\":\"DM2 (2018)\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"Glicada 8,4 % misma fecha\"},\"embarazo\":{\"estado\":\"no_cumple\",\"cita\":\"histerectomía total por miomatosis (2023)\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 58 en control del 18/11\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Remedios que toma hoy: linagliptina 5 mg, gliclazida MR 60 mg, atorvastatina 20 mg\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"no lo firmó y no participó; tampoco ha estado en otros\"}}",
+  "fin": "end_turn",
+  "usd": 0.007365,
+  "tokens_entrada": 2480,
+  "tokens_salida": 291
+ },
+ "90807087876ffa12b28a3633f25b49fb043be4d418a1b2eab7ea6085a3543ae6": {
+  "respuesta": "{\"edad\":{\"estado\":\"cumple\",\"cita\":\"Paciente masculino de sesenta años\"},\"diagnostico\":{\"estado\":\"no_cumple\",\"cita\":\"diabetes mellitus tipo 2 hace ocho meses\"},\"hba1c\":{\"estado\":\"cumple\",\"cita\":\"HbA1c de 9,4 por ciento\"},\"embarazo\":{\"estado\":\"no_aplica\",\"cita\":\"\"},\"renal\":{\"estado\":\"no_cumple\",\"cita\":\"VFG 70\"},\"insulina\":{\"estado\":\"no_cumple\",\"cita\":\"Sin insulina.\"},\"otro_estudio\":{\"estado\":\"no_cumple\",\"cita\":\"Sin participación en estudios clínicos.\"}}",
+  "fin": "end_turn",
+  "usd": 0.005945,
+  "tokens_entrada": 2390,
+  "tokens_salida": 238
+ }
+}
