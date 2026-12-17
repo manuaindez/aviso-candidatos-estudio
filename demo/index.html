@@ -43,15 +43,65 @@
   h2 { font-size:1rem; margin:16px 0 6px; }
   h2:first-child { margin-top:0; }
   .meta { color:var(--suave); font-size:.88rem; margin-top:8px; }
+  .contexto { max-width:1100px; margin:0 auto 20px; padding:0 20px; display:grid; grid-template-columns: repeat(3, 1fr); gap:16px; }
+  @media (max-width: 860px) { .contexto { grid-template-columns: 1fr; } }
+  .contexto section h2, .mas section h2 { margin-top:0; }
+  .contexto ul, .contexto ol, .mas ul { margin:0; padding-left:20px; font-size:.92rem; }
+  .contexto li, .mas li { margin-bottom:4px; }
+  .contexto p, .mas p { font-size:.92rem; margin:0 0 8px; }
+  .mas { max-width:1100px; margin:20px auto 0; padding:0 20px; display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+  @media (max-width: 860px) { .mas { grid-template-columns: 1fr; } }
+  .cifras { display:grid; grid-template-columns: repeat(3, 1fr); gap:10px; margin:8px 0 10px; }
+  .cifra { background:var(--fondo); border:1px solid var(--linea); border-radius:6px; padding:8px; }
+  .cifra strong { display:block; font-size:1.2rem; }
+  .cifra span { font-size:.8rem; color:var(--suave); }
+  a { color: var(--acento); }
   footer { max-width:1100px; margin:24px auto 40px; padding:0 20px; color:var(--suave); font-size:.85rem; }
 </style>
 </head>
 <body>
 <header>
   <h1>Aviso de posibles candidatos al estudio ficticio EST-01</h1>
-  <p class="bajada">Elige una nota de ejemplo o escribe una propia. El código Python del repositorio corre en tu navegador: oculta los datos personales, lee los 7 criterios, comprueba que cada cita esté en la nota y decide. La decisión final siempre es del médico.</p>
+  <p class="bajada">Un estudio clínico busca personas con diabetes tipo 2, pero el médico tratante no alcanza a revisar cada ficha contra los criterios. Este asistente lee la nota clínica, revisa los 7 criterios, muestra la frase exacta que respalda cada uno y avisa al médico cuando la persona <em>podría</em> ser candidata. No contacta al paciente ni decide: la decisión final siempre es del médico.</p>
   <div class="aviso-demo">Datos 100&nbsp;% ficticios. Las notas de ejemplo son del conjunto de prueba <code>reserva_6</code>, escrito para este proyecto. La segunda lectura con modelo usa lecturas ya guardadas: en una nota editada o nueva no hay lectura guardada y el asistente sigue solo con reglas, sin descartar a nadie por su cuenta.</div>
 </header>
+<div class="contexto">
+  <section>
+    <h2>Criterios del estudio ficticio EST-01</h2>
+    <p><strong>Debe cumplir los tres:</strong></p>
+    <ul>
+      <li>Edad de 40 a 75 años.</li>
+      <li>Diabetes tipo 2 diagnosticada hace 1 año o más.</li>
+      <li>HbA1c entre 7,5 % y 10,0 %.</li>
+    </ul>
+    <p style="margin-top:8px"><strong>No debe tener ninguno:</strong></p>
+    <ul>
+      <li>Embarazo (no aplica a hombres ni a mayores de 50).</li>
+      <li>Insuficiencia renal grave: VFG menor de 30.</li>
+      <li>Uso de insulina.</li>
+      <li>Otro estudio clínico en los últimos 6 meses.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Cómo decide</h2>
+    <ol>
+      <li><strong>Oculta</strong> nombres, teléfonos, correos, RUT y direcciones antes de leer.</li>
+      <li><strong>Lee cada criterio con reglas</strong> y guarda la frase que lo respalda.</li>
+      <li><strong>Segunda lectura</strong> con un modelo de lenguaje (Claude), que solo ve la nota anonimizada. Si una lectura quiere descartar y la otra no, una tercera desempata ese criterio.</li>
+      <li><strong>Comprueba</strong> que cada cita esté literalmente en la nota; si no, el dato queda «sin información».</li>
+      <li><strong>Decide en código</strong>, no el modelo, y redacta un aviso de 60 palabras o menos.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>Cómo leer el resultado</h2>
+    <ul>
+      <li><span class="e-cumple">Posible candidato</span>: cumple las tres inclusiones y ninguna exclusión. Se avisa al médico.</li>
+      <li><span class="e-sin_info">Revisar</span>: falta un dato o hay dudas. El aviso dice qué preguntar.</li>
+      <li><span class="e-no_cumple">No candidato</span>: algo claro lo deja fuera, con su cita.</li>
+    </ul>
+    <p style="margin-top:8px">Ante la duda, el asistente prefiere «revisar»: revisar de más le cuesta minutos al médico, pero descartar mal a alguien no lo corrige nadie. <strong>Nunca descarta con una sola lectura.</strong></p>
+  </section>
+</div>
 <main class="grid">
   <section>
     <label for="ejemplo">Nota de ejemplo</label>
@@ -73,6 +123,27 @@
     <p class="meta">El resultado aparece aquí.</p>
   </section>
 </main>
+<div class="mas">
+  <section>
+    <h2>Qué tan bien funciona</h2>
+    <p>Medido con notas nuevas que el asistente nunca había visto (las dos últimas pruebas, 60 notas):</p>
+    <div class="cifras">
+      <div class="cifra"><strong>0 de 20</strong><span>candidatos perdidos</span></div>
+      <div class="cifra"><strong>58 de 60</strong><span>notas bien clasificadas</span></div>
+      <div class="cifra"><strong>97 %</strong><span>datos personales ocultos</span></div>
+    </div>
+    <p>Solo con reglas, sin modelo, acertó entre 16 y 25 de 30 en esas pruebas. El costo con modelo es menor a USD 0,01 por nota; el modo solo reglas funciona sin servicios pagados.</p>
+  </section>
+  <section>
+    <h2>Límites</h2>
+    <ul>
+      <li>Las notas de prueba las escribió IA, no médicos. Falta medir con notas reales etiquetadas por profesionales.</li>
+      <li>Ocultar el 97 % de los datos no es ocultarlos todos: con pacientes reales no debe enviarse texto a un servicio externo sin un detector validado.</li>
+      <li>Puede entender mal una frase y aun así citarla textualmente. La cita permite comprobarlo, pero no garantiza la interpretación: por eso decide una persona.</li>
+    </ul>
+    <p style="margin-top:8px">Detalle completo, pruebas y errores explicados en el <a href="https://github.com/manuaindez/aviso-candidatos-estudio#readme">README del repositorio</a>.</p>
+  </section>
+</div>
 <footer>
   Fecha de referencia del enunciado: 16-12-2026. Reglas de decisión: si algún criterio descarta → no candidato; si falta un dato → revisar; si no → candidato. Código y evaluación en el repositorio (carpeta <code>asistente/</code>, README).
 </footer>
@@ -80,7 +151,7 @@
 <script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
 <script>
 const MODULOS = ["__init__", "texto", "extraccion", "privacidad", "decision", "aviso", "modelo", "flujo"];
-const NOMBRES = { edad: "Edad de 40 a 75 años", diagnostico: "Diabetes tipo 2 hace 1 año o más", hba1c: "HbA1c entre 7,5 y 10,0 %", embarazo: "Excluye · embarazo", renal: "Excluye · VFG menor de 30", insulina: "Excluye · usa insulina", otro_estudio: "Excluye · otro estudio en curso" };
+const NOMBRES = { edad: "Edad de 40 a 75 años", diagnostico: "Diabetes tipo 2 hace 1 año o más", hba1c: "HbA1c entre 7,5 y 10,0 %", embarazo: "Excluye · embarazo", renal: "Excluye · VFG menor de 30", insulina: "Excluye · usa insulina", otro_estudio: "Excluye · otro estudio (6 meses)" };
 const ESTADOS = { cumple: "cumple", no_cumple: "no cumple", sin_info: "sin información", no_aplica: "no aplica" };
 const RESULTADOS = { candidato: "Posible candidato", no_candidato: "No candidato", revisar: "Revisar" };
 let py, ejemplos = [], esperado = {};
