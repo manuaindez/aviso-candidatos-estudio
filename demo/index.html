@@ -112,6 +112,7 @@ async function iniciar() {
     py.FS.mkdirTree("/app/asistente");
     for (const m of MODULOS) {
       const r = await fetch(`../asistente/${m}.py`);
+      if (!r.ok) throw new Error(`no se pudo leer asistente/${m}.py (${r.status})`);
       py.FS.writeFile(`/app/asistente/${m}.py`, await r.text());
     }
     py.FS.writeFile("/app/lecturas.json", await (await fetch("../resultados/lecturas_modelo.json")).text());
